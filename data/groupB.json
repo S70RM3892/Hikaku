@@ -1,0 +1,1892 @@
+[
+ {
+  "id": "osaka-lit",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "文学部 人文学科",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人文学科",
+  "quota": 135,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 82,
+  "bairitsu": 3.0,
+  "totalMax": 660,
+  "kyoteMax": 260,
+  "nijiMax": 400,
+  "kyoteBreakdown": "国50 数50 理40(基礎2) 外50(R:L=3:1) 情報10 地歴・公民60(2科目)",
+  "kyoteNote": "合計260点（共テ比率39.4%）",
+  "nijiBreakdown": "国150・英150・数or地歴100",
+  "nijiNote": "2次国語（記述）あり・数学/地歴は選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 442.17,
+    "avg": 469.21
+   },
+   {
+    "year": 2025,
+    "min": 440.2,
+    "avg": 464.3
+   }
+  ],
+  "suitedFor": [
+   "国語・英語の記述で勝負したい人",
+   "2次重視（約6割）で逆転を狙う人",
+   "数学か地歴か得意な方を選びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "共テ理科は基礎2分野（発展2科目でも可）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=005",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-law",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "法学部 法学科",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "法学科",
+  "quota": 153,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 82,
+  "bairitsu": 2.7,
+  "totalMax": 1200,
+  "kyoteMax": 600,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国120 数120 理基80 外120(R90 L30) 地歴・公民120(2科目) 情報40",
+  "kyoteNote": "合計600点（共テ:2次＝1:1）",
+  "nijiBreakdown": "英200・数200・国200",
+  "nijiNote": "2次で国語・数学とも必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 855.93,
+    "avg": 904.58
+   },
+   {
+    "year": 2025,
+    "min": 802.1,
+    "avg": 851.2
+   }
+  ],
+  "suitedFor": [
+   "文系でも数学を2次で使える人",
+   "共テと2次をバランスよく取れる人",
+   "英・数・国の3教科型が得意な人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=020",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-sci-phys",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "理学部 物理学科",
+  "facultyShort": "理学部物理",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物理学科",
+  "quota": 66,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 79,
+  "bairitsu": 3.4,
+  "totalMax": 1010,
+  "kyoteMax": 310,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数50 理50(2科目) 外50 情報10 地歴・公民50",
+  "kyoteNote": "合計310点（国語の比重が相対的に高い）",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 641.42,
+    "avg": 680.49
+   },
+   {
+    "year": 2025,
+    "min": 590.2,
+    "avg": 635.5
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "共テより2次で差をつけたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "合格者は第1～3次判定のいずれかで決定（詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=030",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-med",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科",
+  "quota": 93,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 70.0,
+  "kyoteRate": 87,
+  "bairitsu": 2.7,
+  "totalMax": 2000,
+  "kyoteMax": 500,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外100(L25) 情報25 地歴・公民75",
+  "kyoteNote": "合計500点（共テ比率25%）",
+  "nijiBreakdown": "数500・理500(2科目)・英500・面接",
+  "nijiNote": "2次国語なし・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1532.0,
+    "avg": 1630.9
+   },
+   {
+    "year": 2025,
+    "min": 1475.8,
+    "avg": 1565.2
+   }
+  ],
+  "suitedFor": [
+   "2次の数・理・英で高得点を取れる人",
+   "共テ比率が低い配点で勝負したい人",
+   "最難関医学科を目指す最上位層"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "面接で医師・研究者としての適性に欠けると判断された場合は筆記の得点に関わらず不合格",
+   "2段階選抜の対象（基準は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=035",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-dent",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "歯学部 歯学科",
+  "facultyShort": "歯学部",
+  "category": "歯",
+  "isMedical": false,
+  "quotaLabel": "歯学科",
+  "quota": 45,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 75,
+  "bairitsu": 2.6,
+  "totalMax": 1670,
+  "kyoteMax": 470,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外100(L25) 情報20 地歴・公民50",
+  "kyoteNote": "合計470点",
+  "nijiBreakdown": "数300・理300(2科目)・英300・面接300",
+  "nijiNote": "2次国語なし・面接に300点の配点",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1016.0,
+    "avg": 1092.72
+   },
+   {
+    "year": 2025,
+    "min": 1031.5,
+    "avg": 1119.6
+   }
+  ],
+  "suitedFor": [
+   "面接で人柄・意欲を伝えられる人",
+   "2次の数・理・英を均等に取れる人",
+   "2次比率7割超で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "面接は300点の配点あり"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=040",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-pharm",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "薬学部 薬学科",
+  "facultyShort": "薬学部",
+  "category": "薬",
+  "isMedical": false,
+  "quotaLabel": "薬学科",
+  "quota": 65,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 80,
+  "bairitsu": 2.2,
+  "totalMax": 1125,
+  "kyoteMax": 425,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計425点",
+  "nijiBreakdown": "数250・理250(2科目)・英150・小論文50・面接",
+  "nijiNote": "2次国語なし・小論文あり・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 693.5,
+    "avg": 756.58
+   },
+   {
+    "year": 2025,
+    "min": 697.15,
+    "avg": 753.38
+   }
+  ],
+  "suitedFor": [
+   "数学・理科の2次記述で稼げる人",
+   "英語より理数で勝負したい人",
+   "小論文・面接にも対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はユーザー提供値（ベネッセ掲載値697.2/753.4と一致）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "面接の結果、薬剤師・薬学研究者になる適性に欠けると判断された場合は筆記の得点に関わらず不合格",
+   "2段階選抜の対象（基準は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=045",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-eng-ei",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "工学部 電子情報工学科",
+  "facultyShort": "工学部電子情報工",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "電子情報工学科",
+  "quota": 173,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.2,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 628.61,
+    "avg": 680.46
+   },
+   {
+    "year": 2025,
+    "min": 609.7,
+    "avg": 671.9
+   }
+  ],
+  "suitedFor": [
+   "数学・物理で得点できる人",
+   "2次比率約7割で逆転を狙う人",
+   "電気・情報系を幅広く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-es-info",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "基礎工学部 情報科学科",
+  "facultyShort": "基礎工学部情報科学",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "情報科学科",
+  "quota": 88,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 80,
+  "bairitsu": 2.4,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 655.97,
+    "avg": 705.26
+   },
+   {
+    "year": 2025,
+    "min": 645.7,
+    "avg": 703.0
+   }
+  ],
+  "suitedFor": [
+   "数学の記述力で勝負したい人",
+   "情報科学を理論から学びたい人",
+   "2次比率約7割で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0590/difficulty/",
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=055",
+   "https://passnavi.obunsha.co.jp/univ/0590/border/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-lit",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "文学部 人文学科",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人文学科",
+  "quota": 110,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.1,
+  "totalMax": 2150,
+  "kyoteMax": 950,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200 理100(基礎2) 外200(L50) 情報50 地歴・公民200(2科目)",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "国400・英400・数200・地歴200",
+  "nijiNote": "2次国語（記述）あり・4教科",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1451,
+    "avg": 1520.46
+   },
+   {
+    "year": 2025,
+    "min": 1491,
+    "avg": 1578.74
+   }
+  ],
+  "suitedFor": [
+   "国語・英語の記述が得意な人",
+   "文系でも数学を2次で使える人",
+   "4教科をバランスよく勉強できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=005",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-law",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "法学部 法律・政治学科",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "法律・政治学科",
+  "quota": 105,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.6,
+  "totalMax": 1550,
+  "kyoteMax": 950,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国200 数200 理100(基礎2) 外200(L50) 情報50 地歴・公民200(2科目)",
+  "kyoteNote": "合計950点（共テ比率61%）",
+  "nijiBreakdown": "数200・英200・小論文200",
+  "nijiNote": "2次国語なし・小論文あり（地歴公民の学習が前提）",
+  "hasInterview": false,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1068,
+    "avg": 1117.99
+   },
+   {
+    "year": 2025,
+    "min": 1099,
+    "avg": 1150.67
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を安定して取れる人",
+   "小論文で論理的に書ける人",
+   "国語より数学・英語が得意な人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=015",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-econ",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "経済学部",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "経済学部（学部一括）",
+  "quota": 165,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.7,
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 数200 理100(基礎2) 外200(L50) 情報50 地歴・公民200(2科目)",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "国500・数500・英500",
+  "nijiNote": "2次国語（記述）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1615,
+    "avg": 1711.34
+   },
+   {
+    "year": 2025,
+    "min": 1672,
+    "avg": 1764.13
+   }
+  ],
+  "suitedFor": [
+   "国・数・英を均等に得点できる人",
+   "文系数学に自信がある人",
+   "2次比率約6割で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=020",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-info-cs",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "情報学部 コンピュータ科学科",
+  "facultyShort": "情報学部CS",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "コンピュータ科学科",
+  "quota": 57,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 80,
+  "bairitsu": 1.9,
+  "totalMax": 2250,
+  "kyoteMax": 950,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数200 理200(物理必須＋1) 外200(L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物理必須＋1)・英300",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1521,
+    "avg": 1668.31
+   },
+   {
+    "year": 2025,
+    "min": 1668,
+    "avg": 1772.12
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述で稼げる人",
+   "共テ・2次とも理数中心で戦う人",
+   "CSを本格的に学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=025",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-sci",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "理学部（学部一括）",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "理学部（学科は入学後に選択）",
+  "quota": 215,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 78,
+  "bairitsu": 2.7,
+  "totalMax": 2400,
+  "kyoteMax": 900,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国300 数100 理100(2科目) 外250(R:L=3:1) 情報50 地歴・公民100",
+  "kyoteNote": "合計900点（共テ国語300点）",
+  "nijiBreakdown": "数600・理600(2科目)・英300",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1524,
+    "avg": 1663.96
+   },
+   {
+    "year": 2025,
+    "min": 1615,
+    "avg": 1757.75
+   }
+  ],
+  "suitedFor": [
+   "入学後に専攻を決めたい人",
+   "2次の数学・理科で稼げる人",
+   "共テ国語・英語も得点源の人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付",
+   "共テ配点（国300・数100）はパスナビ・Kei-Netの表示による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=030",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-med",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科（一般枠）",
+  "quota": 86,
+  "quotaNote": "2026年度一般枠の募集人員。別に地域枠5名",
+  "hensachi": 67.5,
+  "kyoteRate": 86,
+  "bairitsu": 2.8,
+  "totalMax": 2750,
+  "kyoteMax": 950,
+  "nijiMax": 1800,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数600・理600(2科目)・英600・面接・志願理由書",
+  "nijiNote": "2次国語なし・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 2058,
+    "avg": 2232.81
+   },
+   {
+    "year": 2025,
+    "min": 2160,
+    "avg": 2309.83
+   }
+  ],
+  "suitedFor": [
+   "2次の数・理・英で高得点を取れる人",
+   "共テでも9割近く取れる人",
+   "面接・志願理由書に対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付",
+   "2段階選抜あり（Kei-Net表示 650/950、詳細は要項）",
+   "合格者成績は一般枠・地域枠の全合格者に基づく"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=035",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-eei",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 電気電子情報工学科",
+  "facultyShort": "工学部電気電子情報工",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "電気電子情報工学科",
+  "quota": 116,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.8,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1266,
+    "avg": 1351.72
+   },
+   {
+    "year": 2025,
+    "min": 1368,
+    "avg": 1451.96
+   }
+  ],
+  "suitedFor": [
+   "数学・物理・化学で勝負したい人",
+   "2次比率約67%で逆転を狙う人",
+   "電気・情報系を幅広く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に共テのみ・個別のみの高得点者選抜あり（第1志望学科に限る）",
+   "合格最低点は高得点者選抜を除く合格者の最低点"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0490/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/?facultyID=040",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0490/border/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-lit",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "文学部 人文学科",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人文学科",
+  "quota": 77,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 79,
+  "bairitsu": 2.7,
+  "totalMax": 800,
+  "kyoteMax": 450,
+  "nijiMax": 350,
+  "kyoteBreakdown": "国100 数65 理65 外100(L20) 情報20 地歴・公民100(2科目)",
+  "kyoteNote": "合計450点（共テ比率56%）",
+  "nijiBreakdown": "国150・数75・英125",
+  "nijiNote": "2次国語（記述）あり・数学あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 549.2,
+    "avg": 576.126
+   },
+   {
+    "year": 2025,
+    "min": 567.7,
+    "avg": 589.9
+   }
+  ],
+  "suitedFor": [
+   "国語の記述が得意な人",
+   "共テで安定して高得点を取れる人",
+   "文系数学も最低限対応できる人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=005",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-law",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "法学部 法律学科",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "法律学科",
+  "quota": 117,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 80,
+  "bairitsu": 2.8,
+  "totalMax": 850,
+  "kyoteMax": 475,
+  "nijiMax": 375,
+  "kyoteBreakdown": "国100 数75 理50 外100(L20) 情報50 地歴・公民100(2科目)",
+  "kyoteNote": "合計475点（共テ比率56%）",
+  "nijiBreakdown": "国150・数75・英150",
+  "nijiNote": "2次国語（記述）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 584.05,
+    "avg": 607.803
+   },
+   {
+    "year": 2025,
+    "min": 598.2,
+    "avg": 621.9
+   }
+  ],
+  "suitedFor": [
+   "共テ重視の配点で勝負したい人",
+   "国語・英語の記述が得意な人",
+   "数学は守り切れればよい人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=015",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-sci-phys",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "理学部 物理学科",
+  "facultyShort": "理学部物理",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物理学科",
+  "quota": 25,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 78,
+  "bairitsu": 2.5,
+  "totalMax": 855,
+  "kyoteMax": 430,
+  "nijiMax": 425,
+  "kyoteBreakdown": "国75 数100 理100(物理必須＋1) 外100(L20) 情報5 地歴・公民50",
+  "kyoteNote": "合計430点（共テ:2次 ほぼ1:1）",
+  "nijiBreakdown": "数150・理150・英125",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 556.45,
+    "avg": 588.132
+   },
+   {
+    "year": 2025,
+    "min": 577.6,
+    "avg": 622.4
+   }
+  ],
+  "suitedFor": [
+   "共テと2次を同程度に取れる人",
+   "物理・数学が好きな人",
+   "少人数の学科で学びたい人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=015",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-med",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科",
+  "quota": 93,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 67.5,
+  "kyoteRate": 86,
+  "bairitsu": 2.7,
+  "totalMax": 860,
+  "kyoteMax": 380,
+  "nijiMax": 480,
+  "kyoteBreakdown": "国80 数80 理80(2科目) 外80(L16) 情報20 地歴・公民40",
+  "kyoteNote": "合計380点",
+  "nijiBreakdown": "数160・理160(2科目)・英160・面接",
+  "nijiNote": "2次国語なし・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 656.173,
+    "avg": 688.031
+   },
+   {
+    "year": 2025,
+    "min": 687,
+    "avg": 717.6
+   }
+  ],
+  "suitedFor": [
+   "共テ・2次ともに高水準で揃う人",
+   "数・理・英を均等に得点できる人",
+   "面接で適性を示せる人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "面接の結果、医師・医学研究者の適性に大きく欠けると判断された場合は筆記の得点に関わらず不合格"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=040",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-eng-ee",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "工学部 電気電子工学科",
+  "facultyShort": "工学部電気電子工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "電気電子工学科",
+  "quota": 60,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "bairitsu": 3.0,
+  "totalMax": 1000,
+  "kyoteMax": 350,
+  "nijiMax": 650,
+  "kyoteBreakdown": "国100 数50 理50(物・化) 外50(L10) 情報50 地歴・公民50",
+  "kyoteNote": "合計350点",
+  "nijiBreakdown": "数300・理200・英150",
+  "nijiNote": "2次国語なし・数学の比重大",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 579.633,
+    "avg": 619.719
+   },
+   {
+    "year": 2025,
+    "min": 658.8,
+    "avg": 698.6
+   }
+  ],
+  "suitedFor": [
+   "2次数学（300点）で稼げる人",
+   "2次比率65%で逆転を狙う人",
+   "電気・電子分野に興味がある人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=045",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "kobe-si",
+  "univ": "神戸大学",
+  "univShort": "神大",
+  "faculty": "システム情報学部 システム情報学科",
+  "facultyShort": "システム情報学部",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "システム情報学科",
+  "quota": 110,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 4.0,
+  "totalMax": 1000,
+  "kyoteMax": 300,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国50 数50 理50(物・化) 外50(L10) 情報50 地歴・公民50",
+  "kyoteNote": "合計300点（共テ比率30%）",
+  "nijiBreakdown": "数250・理250・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 599.533,
+    "avg": 649.819
+   },
+   {
+    "year": 2025,
+    "min": 646.1,
+    "avg": 697.8
+   }
+  ],
+  "suitedFor": [
+   "2次比率7割で逆転を狙う人",
+   "数学・理科の記述が得意な人",
+   "情報系を工学寄りに学びたい人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の合格者成績（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/0620/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/0620/subject/?facultyID=015",
+   "https://passnavi.obunsha.co.jp/univ/0620/border/",
+   "https://passnavi.obunsha.co.jp/univ/0620/bairitsu/",
+   "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8goukakusyaseiseki.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/1330/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-gs-kis",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "現代システム科学域 知識情報システム学類",
+  "facultyShort": "知識情報システム学類",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "知識情報システム学類",
+  "quota": 40,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 52.5,
+  "kyoteRate": 72,
+  "bairitsu": 3.0,
+  "totalMax": 950,
+  "kyoteMax": 500,
+  "nijiMax": 450,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外100(L25) 情報50 地歴・公民50",
+  "kyoteNote": "合計500点",
+  "nijiBreakdown": "数250・英200",
+  "nijiNote": "2次国語・理科なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 583.25,
+    "avg": 628.66
+   },
+   {
+    "year": 2025,
+    "min": 592,
+    "avg": 617.5
+   }
+  ],
+  "suitedFor": [
+   "2次は数学・英語の2教科で勝負したい人",
+   "共テで幅広く得点できる人",
+   "情報を文理融合で学びたい人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=005",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-law",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "法学部 法学科",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "法学科",
+  "quota": 155,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "bairitsu": 2.8,
+  "totalMax": 1550,
+  "kyoteMax": 950,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国200 数200 理100 外200(L50) 情報50 地歴・公民200(2科目・地歴1必須)",
+  "kyoteNote": "合計950点（共テ比率61%）",
+  "nijiBreakdown": "国300・英300",
+  "nijiNote": "2次国語（記述）あり・2次数学なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1097.5,
+    "avg": 1140.02
+   },
+   {
+    "year": 2025,
+    "min": 1068.5,
+    "avg": 1108.9
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を取れる人",
+   "2次は国語・英語の2教科で戦いたい人",
+   "数学を2次で使いたくない人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=015",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-com",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "商学部 商学科",
+  "facultyShort": "商学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "商学部（一般方式）",
+  "quota": 198,
+  "quotaNote": "2026年度募集人員。2027年度は別に「専門・総合」方式の掲載あり（要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 76,
+  "bairitsu": 3.3,
+  "totalMax": 1025,
+  "kyoteMax": 525,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国100 数100 理50 外150(L37.5) 情報25 地歴・公民100(2科目・地歴1必須)",
+  "kyoteNote": "合計525点",
+  "nijiBreakdown": "国160・数170・英170",
+  "nijiNote": "2次国語（記述）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 702.9,
+    "avg": 730.62
+   },
+   {
+    "year": 2025,
+    "min": 645.9,
+    "avg": 682.4
+   }
+  ],
+  "suitedFor": [
+   "英語が得意で共テでも稼げる人",
+   "国・数・英を均等に取れる人",
+   "共テと2次がほぼ半々の配点が合う人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=025",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-eng-info",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "工学部 情報工学科",
+  "facultyShort": "工学部情報工",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "情報工学科",
+  "quota": 24,
+  "quotaNote": "2026年度前期の募集人員（工学部は中期日程もあり）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "bairitsu": 5.6,
+  "totalMax": 1220,
+  "kyoteMax": 620,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国140 数130 理130(2科目) 外140(L35) 情報20 地歴・公民60",
+  "kyoteNote": "合計620点",
+  "nijiBreakdown": "数250・理200(物理or化学)・英150",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 833.55,
+    "avg": 874.41
+   },
+   {
+    "year": 2025,
+    "min": 803.4,
+    "avg": 836.4
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を取れる人",
+   "共テと2次がほぼ半々の配点が合う人",
+   "少人数・高倍率でも挑戦したい人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "前期の募集人員が少なく倍率が高め"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=035",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-vet",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "獣医学部 獣医学科",
+  "facultyShort": "獣医学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "獣医学科",
+  "quota": 35,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 81,
+  "bairitsu": 3.8,
+  "totalMax": 1550,
+  "kyoteMax": 850,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国200 数200 理100(2科目) 外200(L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計850点（共テ比率55%）",
+  "nijiBreakdown": "数200・理300(2科目)・英200",
+  "nijiNote": "2次国語なし・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1102.0,
+    "avg": 1153.46
+   },
+   {
+    "year": 2025,
+    "min": 1087.5,
+    "avg": 1142.3
+   }
+  ],
+  "suitedFor": [
+   "共テで8割超を安定して取れる人",
+   "2次理科（300点）が得意な人",
+   "獣医師を目指す人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=045",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "omu-med",
+  "univ": "大阪公立大学",
+  "univShort": "大公大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科（一般枠）",
+  "quota": 76,
+  "quotaNote": "2026年度前期の募集人員（パスナビ表示）",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "bairitsu": 2.8,
+  "totalMax": 1575,
+  "kyoteMax": 675,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数200 理200(2科目) 外100(L25) 情報25 地歴・公民50",
+  "kyoteNote": "合計675点（数・理の比重大）",
+  "nijiBreakdown": "数300・理300(2科目)・英300・面接",
+  "nijiNote": "2次国語なし・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1202.75,
+    "avg": 1264.86
+   },
+   {
+    "year": 2025,
+    "min": 1142.5,
+    "avg": 1210.8
+   }
+  ],
+  "suitedFor": [
+   "共テの数学・理科で高得点を取れる人",
+   "2次の数・理・英を均等に取れる人",
+   "面接で適性を示せる人"
+  ],
+  "footnotes": [
+   "2026年度の最低点・平均点は大学公表の入試結果（総合点）",
+   "2025年度の値はベネッセ掲載値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "合格者成績は大阪府指定医療枠を除いた点数",
+   "面接で医師・研究者としての適性を判断し、学力検査の成績にかかわらず不合格となることがある",
+   "2段階選抜あり（パスナビ表記「二段階」、基準は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1205/difficulty/",
+   "https://passnavi.obunsha.co.jp/univ/1205/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/1205/border/",
+   "https://passnavi.obunsha.co.jp/univ/1205/bairitsu/",
+   "https://www.omu.ac.jp/admissions/assets/OMU2026_HLA.pdf",
+   "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "naramed-med",
+  "univ": "奈良県立医科大学",
+  "univShort": "奈良医",
+  "faculty": "医学部 医学科（前期）",
+  "facultyShort": "医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科 前期日程",
+  "quota": 22,
+  "quotaNote": "2026年度前期の募集人員（後期日程は53名）",
+  "hensachi": null,
+  "kyoteRate": 86,
+  "bairitsu": 2.2,
+  "totalMax": 1000,
+  "kyoteMax": 900,
+  "nijiMax": 100,
+  "kyoteBreakdown": "国100 数200 理300(2科目) 外200(R150 L50) 情報50 地歴・公民50",
+  "kyoteNote": "合計900点（共テ比率90%）",
+  "nijiBreakdown": "小論文100・面接",
+  "nijiNote": "2次は小論文・面接のみ（学科試験なし）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 835.0,
+    "avg": 855.48
+   },
+   {
+    "year": 2025,
+    "min": 817,
+    "avg": 859.9
+   }
+  ],
+  "suitedFor": [
+   "共テで9割前後を取れる人",
+   "2次の学科試験を避けたい人",
+   "小論文・面接に自信がある人"
+  ],
+  "footnotes": [
+   "2次に学科試験がないため河合塾ボーダー偏差値の設定なし",
+   "第1段階選抜を実施（Kei-Net表示 730/900・15倍、基準は要項で確認）",
+   "2026年度の最低点・平均点は大学公表、2025年度はベネッセ掲載値",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1250/difficulty/",
+   "https://search.keinet.ne.jp/1635/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/1250/border/",
+   "https://passnavi.obunsha.co.jp/univ/1250/bairitsu/",
+   "https://manabi.benesse.ne.jp/daigaku/school/2220/nyushi/heikin/",
+   "https://www.naramed-u.ac.jp/university/nyushijoho/igakuka/documents/20260427_ippansenbatukekka.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "naramed-nurs",
+  "univ": "奈良県立医科大学",
+  "univShort": "奈良医",
+  "faculty": "医学部 看護学科（一般枠）",
+  "facultyShort": "看護学科",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "看護学科 前期 一般枠",
+  "quota": 40,
+  "quotaNote": "2026年度募集人員。別に地域枠10名（2次配点が異なる）",
+  "hensachi": null,
+  "kyoteRate": 60,
+  "bairitsu": 1.5,
+  "totalMax": 950,
+  "kyoteMax": 750,
+  "nijiMax": 200,
+  "kyoteBreakdown": "国200 数100(1科目) 理100(1科目) 外200 情報50 地歴・公民100",
+  "kyoteNote": "合計750点（共テ比率79%）",
+  "nijiBreakdown": "小論文100・面接100",
+  "nijiNote": "2次は小論文・面接（面接に配点あり）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 613.5,
+    "avg": 651.5
+   },
+   {
+    "year": 2025,
+    "min": 635,
+    "avg": 676.3
+   }
+  ],
+  "suitedFor": [
+   "共テ中心で勝負したい人",
+   "小論文・面接で意欲を伝えられる人",
+   "看護職を目指す人"
+  ],
+  "footnotes": [
+   "2次に学科試験がないため河合塾ボーダー偏差値の設定なし",
+   "2段階選抜の予告あり（Kei-Net表示 5倍、基準は要項で確認）",
+   "2026年度の最低点・平均点は大学公表、2025年度はベネッセ掲載値",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/1250/difficulty/",
+   "https://search.keinet.ne.jp/1635/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/1250/border/",
+   "https://passnavi.obunsha.co.jp/univ/1250/bairitsu/",
+   "https://manabi.benesse.ne.jp/daigaku/school/2220/nyushi/heikin/",
+   "https://naramed-u.ac.jp/university/nyushijoho/kangogakka/documents/r8ippankekka.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ }
+]

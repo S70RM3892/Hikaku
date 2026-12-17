@@ -1,0 +1,1706 @@
+[
+ {
+  "id": "tokyo-bun1",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "文科一類",
+  "facultyShort": "文一",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 387,
+  "quotaNote": "入学後2年間は教養学部、3年次から進学選択で学部へ",
+  "hensachi": 67.5,
+  "kyoteRate": 86,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民200(2科目) 数200 理100 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国120・数80・地歴120(2科目)・外120",
+  "nijiNote": "小論文・面接なし。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 325.01,
+    "avg": 352.7684
+   },
+   {
+    "year": 2025,
+    "min": 336.29,
+    "avg": 359.7405
+   }
+  ],
+  "suitedFor": [
+   "2次の記述（国・地歴・英）で勝負したい人",
+   "地歴2科目を深く論述できる人",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約2.5倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "2027年度は募集人員が387人（2026年度は401人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "tokyo-bun2",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "文科二類",
+  "facultyShort": "文二",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 341,
+  "quotaNote": "入学後2年間は教養学部、3年次から進学選択で学部へ",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民200(2科目) 数200 理100 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国120・数80・地歴120(2科目)・外120",
+  "nijiNote": "小論文・面接なし。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 330.47,
+    "avg": 353.9396
+   },
+   {
+    "year": 2025,
+    "min": 332.24,
+    "avg": 355.8092
+   }
+  ],
+  "suitedFor": [
+   "2次の記述（国・地歴・英）で勝負したい人",
+   "地歴2科目を深く論述できる人",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約2.5倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "2027年度は募集人員が341人（2026年度は353人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "tokyo-bun3",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "文科三類",
+  "facultyShort": "文三",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 453,
+  "quotaNote": "入学後2年間は教養学部、3年次から進学選択で学部へ",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民200(2科目) 数200 理100 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国120・数80・地歴120(2科目)・外120",
+  "nijiNote": "小論文・面接なし。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 316.32,
+    "avg": 339.1589
+   },
+   {
+    "year": 2025,
+    "min": 321.93,
+    "avg": 344.1164
+   }
+  ],
+  "suitedFor": [
+   "2次の記述（国・地歴・英）で勝負したい人",
+   "地歴2科目を深く論述できる人",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約2.5倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "2027年度は募集人員が453人（2026年度は469人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "tokyo-ri1",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "理科一類",
+  "facultyShort": "理一",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 1071,
+  "quotaNote": "入学後2年間は教養学部、3年次から進学選択で学部へ",
+  "hensachi": 67.5,
+  "kyoteRate": 87,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200(2科目) 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国80・数120・理120(2科目)・外120",
+  "nijiNote": "小論文・面接なし。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 303.39,
+    "avg": 332.1105
+   },
+   {
+    "year": 2025,
+    "min": 321.0,
+    "avg": 348.8619
+   }
+  ],
+  "suitedFor": [
+   "2次の数・理・英で得点を積める人",
+   "国語記述にも対応できる理系",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約2.3倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "2027年度は募集人員が1071人（2026年度は1108人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "tokyo-ri2",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "理科二類",
+  "facultyShort": "理二",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 514,
+  "quotaNote": "入学後2年間は教養学部、3年次から進学選択で学部へ",
+  "hensachi": 67.5,
+  "kyoteRate": 87,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200(2科目) 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国80・数120・理120(2科目)・外120",
+  "nijiNote": "小論文・面接なし。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 305.0,
+    "avg": 326.4965
+   },
+   {
+    "year": 2025,
+    "min": 313.15,
+    "avg": 333.2541
+   }
+  ],
+  "suitedFor": [
+   "2次の数・理・英で得点を積める人",
+   "国語記述にも対応できる理系",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約3.0倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "2027年度は募集人員が514人（2026年度は532人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "tokyo-ri3",
+  "univ": "東京大学",
+  "univShort": "東大",
+  "faculty": "理科三類",
+  "facultyShort": "理三",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "科類別募集（前期）",
+  "quota": 92,
+  "quotaNote": "理科三類（主に医学部医学科へ進学）",
+  "hensachi": 72.5,
+  "kyoteRate": 90,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 550,
+  "kyoteMax": 110,
+  "nijiMax": 440,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200(2科目) 外200 情報100（計1000→110換算）",
+  "kyoteNote": "1000点満点を110点に圧縮",
+  "nijiBreakdown": "国80・数120・理120(2科目)・外120",
+  "nijiNote": "面接あり（配点なし・総合判定）。国語記述あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 346.09,
+    "avg": 377.7881
+   },
+   {
+    "year": 2025,
+    "min": 368.67,
+    "avg": 395.2677
+   }
+  ],
+  "suitedFor": [
+   "2次の数理英で高得点を安定させられる人",
+   "面接で医学への適性を示せる人",
+   "共テより記述力で差をつけたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 志願者が募集人員の約2.8倍に達した場合、共通テストの成績で実施（大学公表の予定倍率）",
+   "共通テスト1000点満点を110点に換算（圧縮配点）し、2次440点と合算して550点満点で判定",
+   "合格最低点・平均点は大学公表（令和9年度募集要項 別紙）の550点満点ベース",
+   "面接（配点なし）を含めて総合判定。面接の結果により学力試験の得点にかかわらず不合格となりうる。面接評価は非開示",
+   "2027年度は募集人員が92人（2026年度は97人）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://www.u-tokyo.ac.jp/content/400303085.pdf",
+   "https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html",
+   "https://search.keinet.ne.jp/1120/general/border_rate",
+   "https://search.keinet.ne.jp/1120/general/exam_subject",
+   "https://search.keinet.ne.jp/1120/general/exam_result"
+  ]
+ },
+ {
+  "id": "kyoto-let",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "文学部 人文学科",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 210,
+  "quotaNote": "",
+  "hensachi": 67.5,
+  "kyoteRate": 84,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 750,
+  "kyoteMax": 250,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 地歴公民50 数50 理50 外50 情報15（計265→250換算）",
+  "kyoteNote": "265点満点を250点に換算",
+  "nijiBreakdown": "国150・数100・地歴100・外150",
+  "nijiNote": "国語記述・地歴論述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 488.25,
+    "avg": 518.97
+   },
+   {
+    "year": 2025,
+    "min": 497.79,
+    "avg": 522.69
+   }
+  ],
+  "suitedFor": [
+   "国語・英語の記述力に自信がある人",
+   "地歴の論述で得点できる人",
+   "数学は標準レベルで戦いたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 募集人員の約3.5倍を超えた場合、共通テストの成績で実施",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-law",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "法学部",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 310,
+  "quotaNote": "外国学校出身者の選考（10人以内）を含む",
+  "hensachi": 67.5,
+  "kyoteRate": 84,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 885,
+  "kyoteMax": 285,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国200 地歴公民200 数200 理100 外200 情報50（計950→285換算）",
+  "kyoteNote": "950点満点を285点に換算",
+  "nijiBreakdown": "国150・数150・地歴100・外200",
+  "nijiNote": "国語記述あり。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 558.08,
+    "avg": 601.63
+   },
+   {
+    "year": 2025,
+    "min": 568.38,
+    "avg": 605.65
+   }
+  ],
+  "suitedFor": [
+   "英語の配点が大きい試験が得意な人",
+   "数学も150点分しっかり取れる文系",
+   "共テ全教科を高水準で揃えられる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 募集人員の約3.5倍を超えた場合、共通テストの成績（950点満点）で実施",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース",
+   "志願倍率は2026年度の志願者数837人÷募集人員300人で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-econ-bun",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "経済学部（文系）",
+  "facultyShort": "経済(文系)",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 190,
+  "quotaNote": "経済経営学科 文系型。外国学校出身者の選考（10人以内）を含む",
+  "hensachi": 67.5,
+  "kyoteRate": 84,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 850,
+  "kyoteMax": 300,
+  "nijiMax": 550,
+  "kyoteBreakdown": "国50 地歴公民50 数50 理50 外50 情報50（計300）",
+  "kyoteNote": "共テは300点満点",
+  "nijiBreakdown": "国150・数150・地歴100・外150",
+  "nijiNote": "国語記述あり。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 555.75,
+    "avg": 594.27
+   },
+   {
+    "year": 2025,
+    "min": 552.75,
+    "avg": 586.5
+   }
+  ],
+  "suitedFor": [
+   "数学150点分で差をつけたい文系",
+   "英・国・数をバランス良く書ける人",
+   "共テ6教科を均等に固めた人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 募集人員の約3.5倍を超えた場合、共通テストの成績で実施",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース",
+   "志願倍率は2026年度の志願者数543人÷募集人員180人で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-sci",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "理学部 理学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 274,
+  "quotaNote": "理学科一括募集",
+  "hensachi": 65.0,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1225,
+  "kyoteMax": 250,
+  "nijiMax": 975,
+  "kyoteBreakdown": "国50 地歴公民25 数50 理50 外50 情報25（計250）",
+  "kyoteNote": "共テは250点満点（2次比率が高い）",
+  "nijiBreakdown": "国150・数300・理300(2科目)・外225",
+  "nijiNote": "国語記述あり。数学・理科の配点が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 730.25,
+    "avg": 800.41
+   },
+   {
+    "year": 2025,
+    "min": 776.12,
+    "avg": 844.25
+   }
+  ],
+  "suitedFor": [
+   "数学・理科300点ずつで勝負したい人",
+   "共テより2次の記述で差をつけたい人",
+   "分野を決めずに理学を学びたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 募集人員の約3.0倍を超えた場合、共通テストの成績で実施",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-eng-info",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "工学部 情報学科",
+  "facultyShort": "工学部情報学科",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "学科別募集（工学部一括の受入目安）",
+  "quota": 94,
+  "quotaNote": "工学部は学部一括の募集人員（914人）で、情報学科は受入学生数の目安94人",
+  "hensachi": 65.0,
+  "kyoteRate": 86,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 4.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1025,
+  "kyoteMax": 225,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国25 地歴公民50 数25 理25(物理必須) 外50 情報50（計225）",
+  "kyoteNote": "共テは225点満点（工学部共通）",
+  "nijiBreakdown": "国100・数250・理250(物理・化学)・外200",
+  "nijiNote": "国語記述あり（100点）。理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 645.49,
+    "avg": 694.29
+   },
+   {
+    "year": 2025,
+    "min": 707.52,
+    "avg": 748.86
+   }
+  ],
+  "suitedFor": [
+   "数学・物理化学の記述で得点できる人",
+   "共テ情報Ⅰ・地歴公民も取りこぼさない人",
+   "2次比率の高い試験で逆転したい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 工学部全体の志願者が募集人員の約3.0倍を超えた場合に実施",
+   "共通テストの理科は物理の選択が必須",
+   "共テ科目別配点は河合塾掲載値と大学要項PDF（表の文字列）から確認。要項原本で要確認",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース",
+   "志願倍率は2026年度志願者数400人÷2026年度受入目安97人（大学公表）で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-med",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 100,
+  "quotaNote": "令和9年度選抜要項では100人（入学定員増員を申請中で、認可時は変更）。河合塾は103人と表示",
+  "hensachi": 70.0,
+  "kyoteRate": 89,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1275,
+  "kyoteMax": 275,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国50 地歴公民50 数50 理50 外50 情報25（計275）",
+  "kyoteNote": "共テは275点満点",
+  "nijiBreakdown": "国150・数250・理300(2科目)・外300 ＋面接・本人記載書類",
+  "nijiNote": "面接・書類あり（配点なし）。国語記述あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 876.62,
+    "avg": 940.75
+   },
+   {
+    "year": 2025,
+    "min": 942.5,
+    "avg": 992.65
+   }
+  ],
+  "suitedFor": [
+   "英語・理科300点ずつで高得点を取れる人",
+   "国語記述まで含め全科目隙がない人",
+   "面接で医師志望の経緯を語れる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テスト（1000点満点換算）700点以上の者から、募集人員の約3倍までを選抜",
+   "面接・本人記載書類（受験に至るまでの経緯・志望理由）は配点なし",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース",
+   "志願倍率は2026年度の志願者数267人÷募集人員103人で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "kyoto-pharm",
+  "univ": "京都大学",
+  "univShort": "京大",
+  "faculty": "薬学部",
+  "facultyShort": "薬学部",
+  "category": "薬",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 74,
+  "quotaNote": "薬科学科(4年)・薬学科(6年)を一括募集、入学後に分属",
+  "hensachi": 65.0,
+  "kyoteRate": 83,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 920,
+  "kyoteMax": 220,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国40 地歴公民40 数40 理40 外40 情報20（計220）",
+  "kyoteNote": "共テは220点満点",
+  "nijiBreakdown": "国100・数200・理200(2科目)・外200",
+  "nijiNote": "国語記述あり。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 512.06,
+    "avg": 566.09
+   },
+   {
+    "year": 2025,
+    "min": 551.23,
+    "avg": 604.62
+   }
+  ],
+  "suitedFor": [
+   "2次の数・理・英で得点を稼げる人",
+   "共テより記述力で勝負したい人",
+   "創薬研究と薬剤師の両方に関心がある人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 募集人員の約3.5倍を超えた場合、共通テストの成績で実施",
+   "合格最低点・平均点は河合塾Kei-Net掲載値（大学公表データの転載）。配点と同じ満点ベース"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1280/general/border_rate",
+   "https://search.keinet.ne.jp/1280/general/exam_subject",
+   "https://search.keinet.ne.jp/1280/general/exam_result",
+   "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/senbatsuyokoR9_all-22d87b752c22c5b9d7bcb8ef94505625.pdf"
+  ]
+ },
+ {
+  "id": "hitotsubashi-com",
+  "univ": "一橋大学",
+  "univShort": "一橋",
+  "faculty": "商学部",
+  "facultyShort": "商学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 238,
+  "quotaNote": "河合塾掲載の2027年度募集人員（外国学校出身者選抜分の扱いは要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 83,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1000,
+  "kyoteMax": 300,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国50 地歴公民50(2科目) 数50 理50 外50 情報50（計300）",
+  "kyoteNote": "共テは300点満点（素点ベース）",
+  "nijiBreakdown": "国110・数230・地歴125・外235",
+  "nijiNote": "国語記述あり。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 585,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 554,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学230点で差をつけられる文系",
+   "英語の長文・英作文が得意な人",
+   "共テ6教科を均等に取れる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テストの成績で募集人員の約3倍（河合塾・大学要項）",
+   "合格最低点は河合塾Kei-Net掲載の総合点（共通テスト＋2次、1000点満点）。合格者平均点は掲載なし"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1165/general/border_rate",
+   "https://search.keinet.ne.jp/1165/general/exam_subject",
+   "https://search.keinet.ne.jp/1165/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0330/subject/?facultyID=005",
+   "https://passnavi.obunsha.co.jp/univ/0330/bairitsu/"
+  ]
+ },
+ {
+  "id": "hitotsubashi-econ",
+  "univ": "一橋大学",
+  "univShort": "一橋",
+  "faculty": "経済学部",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 180,
+  "quotaNote": "河合塾掲載の2027年度募集人員（外国学校出身者選抜分の扱いは要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 83,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 4.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1000,
+  "kyoteMax": 210,
+  "nijiMax": 790,
+  "kyoteBreakdown": "国35 地歴公民35(2科目) 数35 理35 外35 情報35（計210）",
+  "kyoteNote": "共テは210点満点（素点ベース）",
+  "nijiBreakdown": "国110・数260・地歴160・外260",
+  "nijiNote": "国語記述あり。数学・英語の配点が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 569,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 529,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学260点で勝負できる文系",
+   "英語でも高得点を狙える人",
+   "共テより2次の記述が得意な人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テストの成績で募集人員の約3倍（河合塾・大学要項）",
+   "合格最低点は河合塾Kei-Net掲載の総合点（共通テスト＋2次、1000点満点）。合格者平均点は掲載なし"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1165/general/border_rate",
+   "https://search.keinet.ne.jp/1165/general/exam_subject",
+   "https://search.keinet.ne.jp/1165/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0330/subject/?facultyID=010",
+   "https://passnavi.obunsha.co.jp/univ/0330/bairitsu/"
+  ]
+ },
+ {
+  "id": "hitotsubashi-law",
+  "univ": "一橋大学",
+  "univShort": "一橋",
+  "faculty": "法学部",
+  "facultyShort": "法学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 144,
+  "quotaNote": "河合塾掲載の2027年度募集人員（外国学校出身者選抜分の扱いは要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 83,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1000,
+  "kyoteMax": 250,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国40 地歴公民50(2科目) 数50 理40 外40 情報30（計250）",
+  "kyoteNote": "共テは250点満点（素点ベース）",
+  "nijiBreakdown": "国120・数180・地歴170・外280",
+  "nijiNote": "国語記述あり。英語の配点が最大",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 582,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 567,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "英語280点を武器にできる人",
+   "地歴の論述で得点できる人",
+   "数学も一定点を取れる文系"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テストの成績で募集人員の約3倍（河合塾・大学要項）",
+   "合格最低点は河合塾Kei-Net掲載の総合点（共通テスト＋2次、1000点満点）。合格者平均点は掲載なし"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1165/general/border_rate",
+   "https://search.keinet.ne.jp/1165/general/exam_subject",
+   "https://search.keinet.ne.jp/1165/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0330/subject/?facultyID=015",
+   "https://passnavi.obunsha.co.jp/univ/0330/bairitsu/"
+  ]
+ },
+ {
+  "id": "hitotsubashi-soc",
+  "univ": "一橋大学",
+  "univShort": "一橋",
+  "faculty": "社会学部",
+  "facultyShort": "社会学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 205,
+  "quotaNote": "河合塾掲載の2027年度募集人員（外国学校出身者選抜分の扱いは要項で確認）",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1000,
+  "kyoteMax": 180,
+  "nijiMax": 820,
+  "kyoteBreakdown": "国20 地歴公民20(2科目) 数20 理90 外20 情報10（計180）",
+  "kyoteNote": "共テは180点満点（素点ベース）",
+  "nijiBreakdown": "国180・数130・地歴230・外280",
+  "nijiNote": "国語記述あり。地歴・英語の配点が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 585,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 563,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "地歴230点の論述で勝負できる人",
+   "国語・英語の記述が得意な人",
+   "2次8割超の配点で逆転したい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テストの成績で募集人員の約3倍（河合塾・大学要項）",
+   "共テの理科90点は河合塾・パスナビの2つの掲載で一致しているが、科目別配点は要項原本で要確認",
+   "合格最低点は河合塾Kei-Net掲載の総合点（共通テスト＋2次、1000点満点）。合格者平均点は掲載なし"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1165/general/border_rate",
+   "https://search.keinet.ne.jp/1165/general/exam_subject",
+   "https://search.keinet.ne.jp/1165/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0330/subject/?facultyID=020",
+   "https://passnavi.obunsha.co.jp/univ/0330/bairitsu/"
+  ]
+ },
+ {
+  "id": "hitotsubashi-sds",
+  "univ": "一橋大学",
+  "univShort": "一橋",
+  "faculty": "ソーシャル・データサイエンス学部",
+  "facultyShort": "SDS学部",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 30,
+  "quotaNote": "河合塾掲載の2027年度募集人員（外国学校出身者選抜分の扱いは要項で確認）",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1000,
+  "kyoteMax": 250,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国40 数40 外40 情報40 ＋地歴・公民・理科から3科目 各30（計250）",
+  "kyoteNote": "共テは250点満点（素点ベース）",
+  "nijiBreakdown": "国100・数330・外230・総合問題90",
+  "nijiNote": "国語記述あり。数学330点＋総合問題",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 601,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 603,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学330点で勝負したい人",
+   "データ分析・社会課題に関心がある人",
+   "共テ情報Ⅰも得点源にできる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 共通テストの成績で募集人員の約3倍（河合塾・大学要項）",
+   "共テの地歴・公民・理科は選択により配点が変わる（30〜60点、河合塾・パスナビ掲載）。要項で要確認",
+   "合格最低点は河合塾Kei-Net掲載の総合点（共通テスト＋2次、1000点満点）。合格者平均点は掲載なし"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1165/general/border_rate",
+   "https://search.keinet.ne.jp/1165/general/exam_subject",
+   "https://search.keinet.ne.jp/1165/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0330/subject/?facultyID=025",
+   "https://passnavi.obunsha.co.jp/univ/0330/bairitsu/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-sci",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "理学院",
+  "facultyShort": "理学院",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学院別募集（前期・理工学系）",
+  "quota": 128,
+  "quotaNote": "入学後1年目は学院単位で学び、2年目に系へ所属（2027年度募集人員は河合塾・ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 80,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 750,
+  "kyoteMax": 0,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国 地歴公民(1) 数(IA・IIBC) 理(2科目) 外 情報（第1段階選抜のみに使用）",
+  "kyoteNote": "共通テストは第1段階選抜のみに利用（合否判定の得点には含まない）",
+  "nijiBreakdown": "数300・理300(物理・化学)・外150",
+  "nijiNote": "国語なし。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 406,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 479,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学300点で勝負したい人",
+   "物理・化学の記述が得意な人",
+   "国語の2次試験を避けたい理系"
+  ],
+  "footnotes": [
+   "共通テストは第1段階選抜のみに利用し、合否は2次750点で判定（kyoteMax=0）",
+   "第1段階選抜: 河合塾掲載では約3.5倍",
+   "合格最低点は2次750点満点ベース（河合塾・ベネッセ掲載）。合格者平均点は掲載なし",
+   "倍率は2026年度の実質倍率（受験者÷合格者）。学院別の2026年度募集人員が未掲載のため志願倍率は算出せず"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-eng",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "工学院",
+  "facultyShort": "工学院",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学院別募集（前期・理工学系）",
+  "quota": 261,
+  "quotaNote": "入学後1年目は学院単位で学び、2年目に系へ所属（2027年度募集人員は河合塾・ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 81,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 750,
+  "kyoteMax": 0,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国 地歴公民(1) 数(IA・IIBC) 理(2科目) 外 情報（第1段階選抜のみに使用）",
+  "kyoteNote": "共通テストは第1段階選抜のみに利用（合否判定の得点には含まない）",
+  "nijiBreakdown": "数300・理300(物理・化学)・外150",
+  "nijiNote": "国語なし。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 393,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 451,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学300点で勝負したい人",
+   "物理・化学の記述が得意な人",
+   "国語の2次試験を避けたい理系"
+  ],
+  "footnotes": [
+   "共通テストは第1段階選抜のみに利用し、合否は2次750点で判定（kyoteMax=0）",
+   "第1段階選抜: 河合塾掲載では約3.5倍",
+   "合格最低点は2次750点満点ベース（河合塾・ベネッセ掲載）。合格者平均点は掲載なし",
+   "倍率は2026年度の実質倍率（受験者÷合格者）。学院別の2026年度募集人員が未掲載のため志願倍率は算出せず"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-mat",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "物質理工学院",
+  "facultyShort": "物質理工学院",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学院別募集（前期・理工学系）",
+  "quota": 133,
+  "quotaNote": "入学後1年目は学院単位で学び、2年目に系へ所属（2027年度募集人員は河合塾・ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 79,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 750,
+  "kyoteMax": 0,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国 地歴公民(1) 数(IA・IIBC) 理(2科目) 外 情報（第1段階選抜のみに使用）",
+  "kyoteNote": "共通テストは第1段階選抜のみに利用（合否判定の得点には含まない）",
+  "nijiBreakdown": "数300・理300(物理・化学)・外150",
+  "nijiNote": "国語なし。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 380,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 440,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "化学・材料に関心がある理系",
+   "数学300点で勝負したい人",
+   "国語の2次試験を避けたい理系"
+  ],
+  "footnotes": [
+   "共通テストは第1段階選抜のみに利用し、合否は2次750点で判定（kyoteMax=0）",
+   "第1段階選抜: 河合塾掲載では約3.5倍",
+   "合格最低点は2次750点満点ベース（河合塾・ベネッセ掲載）。合格者平均点は掲載なし",
+   "倍率は2026年度の実質倍率（受験者÷合格者）。学院別の2026年度募集人員が未掲載のため志願倍率は算出せず"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-info",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "情報理工学院",
+  "facultyShort": "情報理工学院",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "学院別募集（前期・理工学系）",
+  "quota": 106,
+  "quotaNote": "入学後1年目は学院単位で学び、2年目に系へ所属（2027年度募集人員は河合塾・ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 82,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 4.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 750,
+  "kyoteMax": 0,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国 地歴公民(1) 数(IA・IIBC) 理(2科目) 外 情報（第1段階選抜のみに使用）",
+  "kyoteNote": "共通テストは第1段階選抜のみに利用（合否判定の得点には含まない）",
+  "nijiBreakdown": "数300・理300(物理・化学)・外150",
+  "nijiNote": "国語なし。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 422,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 480,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "数学300点で勝負したい人",
+   "情報・計算機科学に進みたい人",
+   "国語の2次試験を避けたい理系"
+  ],
+  "footnotes": [
+   "共通テストは第1段階選抜のみに利用し、合否は2次750点で判定（kyoteMax=0）",
+   "第1段階選抜: 河合塾掲載では約3.5倍",
+   "合格最低点は2次750点満点ベース（河合塾・ベネッセ掲載）。合格者平均点は掲載なし",
+   "倍率は2026年度の実質倍率（受験者÷合格者）。学院別の2026年度募集人員が未掲載のため志願倍率は算出せず"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-life",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "生命理工学院",
+  "facultyShort": "生命理工学院",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学院別募集（前期・理工学系）",
+  "quota": 105,
+  "quotaNote": "入学後1年目は学院単位で学び、2年目に系へ所属（2027年度募集人員は河合塾・ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 79,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 1.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 750,
+  "kyoteMax": 0,
+  "nijiMax": 750,
+  "kyoteBreakdown": "国 地歴公民(1) 数(IA・IIBC) 理(2科目) 外 情報（第1段階選抜のみに使用）",
+  "kyoteNote": "共通テストは第1段階選抜のみに利用（合否判定の得点には含まない）",
+  "nijiBreakdown": "数300・理300(物理・化学)・外150",
+  "nijiNote": "国語なし。小論文・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 371,
+    "avg": null
+   },
+   {
+    "year": 2025,
+    "min": 430,
+    "avg": null
+   }
+  ],
+  "suitedFor": [
+   "生命科学を物理・化学から学びたい人",
+   "数学300点で勝負したい人",
+   "国語の2次試験を避けたい理系"
+  ],
+  "footnotes": [
+   "共通テストは第1段階選抜のみに利用し、合否は2次750点で判定（kyoteMax=0）",
+   "第1段階選抜: 河合塾掲載では約3.5倍",
+   "合格最低点は2次750点満点ベース（河合塾・ベネッセ掲載）。合格者平均点は掲載なし",
+   "倍率は2026年度の実質倍率（受験者÷合格者）。学院別の2026年度募集人員が未掲載のため志願倍率は算出せず"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-med",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 69,
+  "quotaNote": "",
+  "hensachi": 70.0,
+  "kyoteRate": 89,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 540,
+  "kyoteMax": 180,
+  "nijiMax": 360,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200(2科目) 外200 情報100（計1000→180換算）",
+  "kyoteNote": "1000点満点を180点に圧縮",
+  "nijiBreakdown": "数120・理120(2科目)・外120 ＋面接",
+  "nijiNote": "面接あり（配点なし）。国語なし",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 375.56,
+    "avg": 404.39
+   },
+   {
+    "year": 2025,
+    "min": 393.3,
+    "avg": 408.53
+   }
+  ],
+  "suitedFor": [
+   "数・理・英の3教科で勝負したい人",
+   "国語の2次試験を避けたい人",
+   "共テの比重が小さい方が良い人"
+  ],
+  "footnotes": [
+   "共通テスト1000点を180点に換算し、2次360点と合わせて540点満点",
+   "第1段階選抜: 河合塾掲載では約4倍",
+   "面接は配点なし（河合塾・ベネッセ掲載）",
+   "合格最低点・平均点は540点満点ベース（2026年度は河合塾、2025年度は河合塾・ベネッセ掲載）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "sciencetokyo-dent",
+  "univ": "東京科学大学",
+  "univShort": "科学大",
+  "faculty": "歯学部 歯学科",
+  "facultyShort": "歯学部歯学科",
+  "category": "歯",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 33,
+  "quotaNote": "",
+  "hensachi": 60.0,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 540,
+  "kyoteMax": 180,
+  "nijiMax": 360,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200(2科目) 外200 情報100（計1000→180換算）",
+  "kyoteNote": "1000点満点を180点に圧縮",
+  "nijiBreakdown": "数120・理120(2科目)・外120 ＋面接",
+  "nijiNote": "面接あり（配点なし）。国語なし",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 271.56,
+    "avg": 297.49
+   },
+   {
+    "year": 2025,
+    "min": 310.36,
+    "avg": 331.29
+   }
+  ],
+  "suitedFor": [
+   "数・理・英の3教科で勝負したい人",
+   "国語の2次試験を避けたい人",
+   "面接で歯科への志望を語れる人"
+  ],
+  "footnotes": [
+   "共通テスト1000点を180点に換算し、2次360点と合わせて540点満点",
+   "第1段階選抜: 河合塾掲載では約4倍",
+   "面接は配点なし（河合塾・ベネッセ掲載）",
+   "合格最低点・平均点は540点満点ベース（2026年度は河合塾、2025年度は河合塾・ベネッセ掲載）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1150/general/border_rate",
+   "https://search.keinet.ne.jp/1150/general/exam_subject",
+   "https://search.keinet.ne.jp/1150/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/hoshiki/ippan/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1165/nyushi/heikin/"
+  ]
+ },
+ {
+  "id": "kpum-med",
+  "univ": "京都府立医科大学",
+  "univShort": "京府医",
+  "faculty": "医学部 医学科",
+  "facultyShort": "医学部医学科",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 92,
+  "quotaNote": "2027年度募集人員（河合塾掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 83,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 3.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1100,
+  "kyoteMax": 500,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国100 地歴公民50(1科目) 数100 理100(2科目) 外100 情報50（計500）",
+  "kyoteNote": "共テは500点満点",
+  "nijiBreakdown": "数200・理200(2科目)・外200 ＋小論文・面接",
+  "nijiNote": "小論文・面接あり（配点なし）。国語なし",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 750.0,
+    "avg": 797.8
+   },
+   {
+    "year": 2025,
+    "min": 703.0,
+    "avg": 763.4
+   }
+  ],
+  "suitedFor": [
+   "共テと2次をバランス良く取れる人",
+   "数・理・英の記述が得意な人",
+   "小論文・面接で適性を示せる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 河合塾掲載では約3倍（2026年度は実施、2025年度は実施せず）",
+   "小論文は面接の資料として調査書等と併せて用いる。面接の結果により、学力試験の成績にかかわらず不合格となることがある（パスナビ掲載の要項記載）",
+   "合格最低点・平均点は1100点満点ベース（河合塾Kei-Net掲載、第2段階選抜合格者）",
+   "志願倍率は2026年度の志願者数309人÷募集人員93人で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1600/general/border_rate",
+   "https://search.keinet.ne.jp/1600/general/exam_subject",
+   "https://search.keinet.ne.jp/1600/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/1180/subject/?facultyID=005"
+  ]
+ },
+ {
+  "id": "kpum-nurs",
+  "univ": "京都府立医科大学",
+  "univShort": "京府医",
+  "faculty": "医学部 看護学科",
+  "facultyShort": "看護学科",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "一般選抜 前期日程",
+  "quota": 45,
+  "quotaNote": "2027年度募集人員（河合塾掲載）",
+  "hensachi": 50.0,
+  "kyoteRate": 63,
+  "difficultyYear": "2027年度入試 河合塾ボーダー",
+  "bairitsu": 1.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願",
+  "totalMax": 1300,
+  "kyoteMax": 1000,
+  "nijiMax": 300,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200 理200 外200 情報100（計1000）",
+  "kyoteNote": "共テは1000点満点（共テ比率が高い）",
+  "nijiBreakdown": "外150・総合問題150 ＋面接",
+  "nijiNote": "面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 813.0,
+    "avg": 900.6
+   },
+   {
+    "year": 2025,
+    "min": 892.0,
+    "avg": 948.6
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を安定して取れる人",
+   "英語と総合問題で勝負したい人",
+   "看護職を志望している人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 河合塾掲載では約3倍",
+   "共テ科目別配点は河合塾掲載のみで確認。要項原本で要確認",
+   "合格最低点・平均点は1300点満点ベース（河合塾Kei-Net掲載、第2段階選抜合格者）",
+   "志願倍率は2026年度の志願者数54人÷募集人員45人で算出"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1600/general/border_rate",
+   "https://search.keinet.ne.jp/1600/general/exam_subject",
+   "https://search.keinet.ne.jp/1600/general/exam_result"
+  ]
+ }
+]

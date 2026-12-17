@@ -1,0 +1,31 @@
+{
+  "name": "univ-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "merge": "node scripts/merge.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "esbuild test/calc.test.ts --bundle --platform=node --outfile=test/calc.test.cjs --log-level=warning && node test/calc.test.cjs && node test/dom.test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "html2canvas": "^1.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.24.2",
+    "jsdom": "^25.0.1",
+    "playwright": "^1.49.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^7.0.2"
+  }
+}
