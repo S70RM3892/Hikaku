@@ -1,0 +1,2048 @@
+[
+ {
+  "id": "nagoya-eng-chem",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 化学生命工学科",
+  "facultyShort": "工学部化学生命工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "化学生命工学科",
+  "quota": 85,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 76,
+  "bairitsu": 2.6,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1197,
+    "avg": 1291.05
+   },
+   {
+    "year": 2025,
+    "min": 1287,
+    "avg": 1384.93
+   }
+  ],
+  "suitedFor": [
+   "化学・物理の記述で稼げる人",
+   "化学・生命系の工学に興味がある人",
+   "2次比率約67%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-phys",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 物理工学科",
+  "facultyShort": "工学部物理工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物理工学科",
+  "quota": 73,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "bairitsu": 2.3,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1191,
+    "avg": 1263.19
+   },
+   {
+    "year": 2025,
+    "min": 1306,
+    "avg": 1377.63
+   }
+  ],
+  "suitedFor": [
+   "物理の理解を深めたい人",
+   "数学・物理の記述が得意な人",
+   "2次比率約67%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-mat",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 マテリアル工学科",
+  "facultyShort": "工学部マテリアル工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "マテリアル工学科",
+  "quota": 95,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 75,
+  "bairitsu": 2.1,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1190,
+    "avg": 1264.88
+   },
+   {
+    "year": 2025,
+    "min": 1324,
+    "avg": 1394.68
+   }
+  ],
+  "suitedFor": [
+   "材料・物質科学に興味がある人",
+   "物理・化学をバランスよく解ける人",
+   "共テより2次で勝負したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-mech",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 機械・航空宇宙工学科",
+  "facultyShort": "工学部機械・航空宇宙工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "機械・航空宇宙工学科",
+  "quota": 145,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.5,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1239,
+    "avg": 1342.78
+   },
+   {
+    "year": 2025,
+    "min": 1374,
+    "avg": 1471.78
+   }
+  ],
+  "suitedFor": [
+   "機械・航空宇宙を学びたい人",
+   "数学・物理の記述で稼げる人",
+   "共テ8割前後を安定して取れる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-energy",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 エネルギー理工学科",
+  "facultyShort": "工学部エネルギー理工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "エネルギー理工学科",
+  "quota": 34,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 57.5,
+  "kyoteRate": 75,
+  "bairitsu": 2.0,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1200,
+    "avg": 1242.51
+   },
+   {
+    "year": 2025,
+    "min": 1314,
+    "avg": 1396.08
+   }
+  ],
+  "suitedFor": [
+   "原子力・エネルギーに関心がある人",
+   "物理・化学で得点できる人",
+   "少人数学科で学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-eng-civil",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "工学部 環境土木・建築学科",
+  "facultyShort": "工学部環境土木・建築",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "環境土木・建築学科",
+  "quota": 72,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 76,
+  "bairitsu": 2.2,
+  "totalMax": 1935,
+  "kyoteMax": 635,
+  "nijiMax": 1300,
+  "kyoteBreakdown": "国200 数100 理100(物・化) 外100(R75・L25) 情報35 地歴・公民100",
+  "kyoteNote": "合計635点",
+  "nijiBreakdown": "数500・理500(物理・化学)・英300",
+  "nijiNote": "2次国語なし・理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1192,
+    "avg": 1291.91
+   },
+   {
+    "year": 2025,
+    "min": 1306,
+    "avg": 1405.12
+   }
+  ],
+  "suitedFor": [
+   "建築・都市・土木に興味がある人",
+   "数学・物理・化学で勝負したい人",
+   "2次比率約67%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "個別数学は試験室で公式集を配付",
+   "募集人員の各10%を限度に、第1志望学科に限り共テ重視・個別のみの高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-edu",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "教育学部 人間発達科学科",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人間発達科学科",
+  "quota": 55,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.5,
+  "totalMax": 2750,
+  "kyoteMax": 950,
+  "nijiMax": 1800,
+  "kyoteBreakdown": "国200 数200 外200(R150・L50) 情報50 地歴・公民＋理科で計300（地公100〜200・理100〜200）",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "国600・数600・英600",
+  "nijiNote": "2次国語あり（国・数・英の3教科均等配点）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1797,
+    "avg": 1907.79
+   },
+   {
+    "year": 2025,
+    "min": 1882,
+    "avg": 1991.05
+   }
+  ],
+  "suitedFor": [
+   "国・数・英をバランスよく解ける人",
+   "2次比率約65%で逆転を狙う人",
+   "文理どちらの科目選択でも受けたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "共テの地歴・公民と理科は、組合せにより100または200点（Kei-Net備考: 理2・地公2から3）",
+   "2025年度値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-agr-env",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "農学部 生物環境科学科",
+  "facultyShort": "農学部生物環境科学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "生物環境科学科",
+  "quota": 27,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "bairitsu": 1.9,
+  "totalMax": 2500,
+  "kyoteMax": 950,
+  "nijiMax": 1550,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数400・理600(2科目)・英400・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1576,
+    "avg": 1621.07
+   },
+   {
+    "year": 2025,
+    "min": 1610,
+    "avg": 1711.79
+   }
+  ],
+  "suitedFor": [
+   "環境・生態に関心がある人",
+   "理科2科目の記述で稼げる人",
+   "国語(現代文)も対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "募集人員の20%を限度に、第1志望学科に限り個別学力検査の成績のみで選抜する高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から推定した対応のため要確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-agr-bio",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "農学部 資源生物科学科",
+  "facultyShort": "農学部資源生物科学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "資源生物科学科",
+  "quota": 43,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "bairitsu": 2.1,
+  "totalMax": 2500,
+  "kyoteMax": 950,
+  "nijiMax": 1550,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数400・理600(2科目)・英400・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1607,
+    "avg": 1692.38
+   },
+   {
+    "year": 2025,
+    "min": 1602,
+    "avg": 1703.22
+   }
+  ],
+  "suitedFor": [
+   "動植物・食料生産に興味がある人",
+   "理科600点で勝負したい人",
+   "国語(現代文)も対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "募集人員の20%を限度に、第1志望学科に限り個別学力検査の成績のみで選抜する高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から推定した対応のため要確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-agr-appl",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "農学部 応用生命科学科",
+  "facultyShort": "農学部応用生命科学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "応用生命科学科",
+  "quota": 66,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "bairitsu": 2.6,
+  "totalMax": 2500,
+  "kyoteMax": 950,
+  "nijiMax": 1550,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数400・理600(2科目)・英400・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1592,
+    "avg": 1700.35
+   },
+   {
+    "year": 2025,
+    "min": 1642,
+    "avg": 1728.22
+   }
+  ],
+  "suitedFor": [
+   "生命科学・化学に興味がある人",
+   "理科2科目の記述が得意な人",
+   "国語(現代文)も対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "募集人員の20%を限度に、第1志望学科に限り個別学力検査の成績のみで選抜する高得点者選抜あり",
+   "合格最低点は高得点者選抜を除く合格者の最低点",
+   "2025年度の学科別値は大学PDFの行順から推定した対応のため要確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-hs-nurs",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 保健学科 看護学専攻",
+  "facultyShort": "保健学科看護学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 看護学専攻",
+  "quota": 45,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 52.5,
+  "kyoteRate": 65,
+  "bairitsu": 2.2,
+  "totalMax": 2600,
+  "kyoteMax": 950,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物・化・生から2)・英500・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1317,
+    "avg": 1439.83
+   },
+   {
+    "year": 2025,
+    "min": 1423,
+    "avg": 1544.17
+   }
+  ],
+  "suitedFor": [
+   "看護職を目指す人",
+   "数・理・英をバランスよく解ける人",
+   "国語(現代文)にも対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-hs-rad",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 保健学科 放射線技術科学専攻",
+  "facultyShort": "保健学科放射線技術科学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 放射線技術科学専攻",
+  "quota": 30,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 55.0,
+  "kyoteRate": 71,
+  "bairitsu": 2.5,
+  "totalMax": 2600,
+  "kyoteMax": 950,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物・化・生から2)・英500・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1418,
+    "avg": 1530.0
+   },
+   {
+    "year": 2025,
+    "min": 1631,
+    "avg": 1751.26
+   }
+  ],
+  "suitedFor": [
+   "診療放射線技師を目指す人",
+   "物理・数学で得点できる人",
+   "国語(現代文)にも対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-hs-lab",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 保健学科 検査技術科学専攻",
+  "facultyShort": "保健学科検査技術科学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 検査技術科学専攻",
+  "quota": 25,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 55.0,
+  "kyoteRate": 70,
+  "bairitsu": 2.5,
+  "totalMax": 2600,
+  "kyoteMax": 950,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物・化・生から2)・英500・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1373,
+    "avg": 1517.77
+   },
+   {
+    "year": 2025,
+    "min": 1555,
+    "avg": 1663.23
+   }
+  ],
+  "suitedFor": [
+   "臨床検査技師を目指す人",
+   "化学・生物で得点できる人",
+   "国語(現代文)にも対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-hs-pt",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 保健学科 理学療法学専攻",
+  "facultyShort": "保健学科理学療法学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 理学療法学専攻",
+  "quota": 13,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 55.0,
+  "kyoteRate": 70,
+  "bairitsu": 1.5,
+  "totalMax": 2600,
+  "kyoteMax": 950,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物・化・生から2)・英500・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1264,
+    "avg": 1470.92
+   },
+   {
+    "year": 2025,
+    "min": 1569,
+    "avg": 1735.27
+   }
+  ],
+  "suitedFor": [
+   "理学療法士を目指す人",
+   "数・理・英をバランスよく解ける人",
+   "少人数で学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-hs-ot",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 保健学科 作業療法学専攻",
+  "facultyShort": "保健学科作業療法学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 作業療法学専攻",
+  "quota": 13,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 50.0,
+  "kyoteRate": 65,
+  "bairitsu": 2.5,
+  "totalMax": 2600,
+  "kyoteMax": 950,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数500・理500(物・化・生から2)・英500・国150(現代文)",
+  "nijiNote": "2次国語あり（現代文150点）・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1282,
+    "avg": 1409.93
+   },
+   {
+    "year": 2025,
+    "min": 1348,
+    "avg": 1513.76
+   }
+  ],
+  "suitedFor": [
+   "作業療法士を目指す人",
+   "数・理・英をバランスよく解ける人",
+   "少人数で学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-med-chiiki",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "医学部 医学科（地域枠）",
+  "facultyShort": "医学部医学科(地域枠)",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科（地域枠）",
+  "quota": 5,
+  "quotaNote": "2027年度要項では0名（入学定員の延長申請が認められた場合5名）。2026年度は5名",
+  "hensachi": 67.5,
+  "kyoteRate": 86,
+  "bairitsu": 3.0,
+  "totalMax": 2750,
+  "kyoteMax": 950,
+  "nijiMax": 1800,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数600・理600(2科目)・英600・面接・志願理由書",
+  "nijiNote": "2次国語なし・面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 2058,
+    "avg": 2232.81
+   },
+   {
+    "year": 2025,
+    "min": 2160,
+    "avg": 2309.83
+   }
+  ],
+  "suitedFor": [
+   "地域医療に従事する意思がある人",
+   "2次の数・理・英で高得点を取れる人",
+   "面接・志願理由書に対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "合格者成績は一般枠・地域枠の全合格者に基づく（地域枠単独の値は非公表）",
+   "2段階選抜: 共テ950点中650点以上",
+   "個別数学は試験室で公式集を配付",
+   "地域枠の出願要件等は要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-info-nat",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "情報学部 自然情報学科",
+  "facultyShort": "情報学部自然情報",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "自然情報学科",
+  "quota": 34,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.1,
+  "totalMax": 2050,
+  "kyoteMax": 950,
+  "nijiMax": 1100,
+  "kyoteBreakdown": "国200 数200 理200(2科目) 外200(R150・L50) 情報50 地歴・公民100",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数400・理300(1科目)・英400",
+  "nijiNote": "2次国語なし・理科は1科目",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1360,
+    "avg": 1471.03
+   },
+   {
+    "year": 2025,
+    "min": 1484,
+    "avg": 1578.67
+   }
+  ],
+  "suitedFor": [
+   "数理・データの理論に興味がある人",
+   "数学・英語の記述で稼げる人",
+   "理科は1科目に絞りたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "2025年度値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "nagoya-info-hs",
+  "univ": "名古屋大学",
+  "univShort": "名大",
+  "faculty": "情報学部 人間・社会情報学科",
+  "facultyShort": "情報学部人間・社会情報",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "人間・社会情報学科",
+  "quota": 30,
+  "quotaNote": "2027年度募集人員（選抜要項）。2026年度と同数",
+  "hensachi": 62.5,
+  "kyoteRate": 78,
+  "bairitsu": 2.8,
+  "totalMax": 2050,
+  "kyoteMax": 950,
+  "nijiMax": 1100,
+  "kyoteBreakdown": "国200 数200 理100(基礎2科目) 外200(R150・L50) 情報50 地歴・公民200(2科目)",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "英700・数学または地歴400(選択)",
+  "nijiNote": "2次国語なし・英語700点の英語重視・数学(数Ⅲなし)か地歴を選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1403,
+    "avg": 1503.26
+   },
+   {
+    "year": 2025,
+    "min": 1495,
+    "avg": 1568.27
+   }
+  ],
+  "suitedFor": [
+   "英語が最大の得点源の人",
+   "数学か地歴の得意な方で勝負したい人",
+   "情報と社会・人間の関係に興味がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は大学公表の総合点（共テ＋個別、2026・2025年度の得点状況）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ掲載の人数から算出）",
+   "募集人員・配点は2027年度（令和9年度）選抜要項による",
+   "2025年度値は大学PDFの行順から対応付け（要確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1250/general/border_rate",
+   "https://search.keinet.ne.jp/1250/general/exam_subject",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/r9_senbatsuyoko.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0490/subject/",
+   "https://passnavi.obunsha.co.jp/univ/0490/bairitsu/",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R8.tokuten.pdf",
+   "https://www.nagoya-u.ac.jp/admissions/exam/upload/R7.tokuten.pdf"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "tohoku-edu",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "教育学部 教育科学科",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "教育科学科",
+  "quota": 49,
+  "quotaNote": "2027年度募集人員（Kei-Net）",
+  "hensachi": 60.0,
+  "kyoteRate": 76,
+  "bairitsu": 2.7,
+  "totalMax": 2700,
+  "kyoteMax": 950,
+  "nijiMax": 1750,
+  "kyoteBreakdown": "国200 数200 理100(基礎2または専門1) 外200(R150・L50) 情報50 地歴・公民200(2科目)",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "国650・数450(数Ⅲなし)・英650",
+  "nijiNote": "2次国語あり（国・英重視）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1711.03
+   }
+  ],
+  "suitedFor": [
+   "国語・英語の記述が得意な人",
+   "数学(数Ⅲなし)も対応できる人",
+   "教育・人間の学びに関心がある人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-econ-ri",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "経済学部（理系）",
+  "facultyShort": "経済学部(理系)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "経済学部 理系入試",
+  "quota": 12,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では10",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 1.9,
+  "totalMax": 2900,
+  "kyoteMax": 1100,
+  "nijiMax": 1800,
+  "kyoteBreakdown": "国300 数200 理200(2科目) 外200(R150・L50) 情報50 地歴・公民150(1科目)",
+  "kyoteNote": "合計1100点",
+  "nijiBreakdown": "数600(数Ⅲ含む)・理600(2科目)・英600",
+  "nijiNote": "2次国語なし・理系科目で経済学部を受験",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1884.0
+   }
+  ],
+  "suitedFor": [
+   "数学・理科で経済学部を目指す人",
+   "共テ国語300点で稼げる人",
+   "数理的に経済を学びたい人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）",
+   "Kei-Netの2027年度表示では第1段階選抜約5.8倍（2026年度要項では約4倍）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=020"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-sci-math",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "理学部 数学系",
+  "facultyShort": "理学部(数学系)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "系別募集（数学系）",
+  "quota": 26,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では27",
+  "hensachi": 60.0,
+  "kyoteRate": 80,
+  "bairitsu": 2.5,
+  "totalMax": 2350,
+  "kyoteMax": 750,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国150 数150 理150(2科目) 外150(R:L=3:1) 情報50 地歴・公民100(1科目)",
+  "kyoteNote": "合計750点",
+  "nijiBreakdown": "数600・理600(2科目)・英400",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1608.74
+   }
+  ],
+  "suitedFor": [
+   "数学の記述で圧倒的に稼げる人",
+   "純粋数学を深く学びたい人",
+   "2次比率約68%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=025"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-sci-chem",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "理学部 化学系",
+  "facultyShort": "理学部(化学系)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "系別募集（化学系）",
+  "quota": 36,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では40",
+  "hensachi": 60.0,
+  "kyoteRate": 80,
+  "bairitsu": 1.6,
+  "totalMax": 2350,
+  "kyoteMax": 750,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国150 数150 理150(2科目) 外150(R:L=3:1) 情報50 地歴・公民100(1科目)",
+  "kyoteNote": "合計750点",
+  "nijiBreakdown": "数600・理600(2科目)・英400",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1608.74
+   }
+  ],
+  "suitedFor": [
+   "化学を専門に学びたい人",
+   "数学・理科の記述で稼げる人",
+   "2次比率約68%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=025"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-sci-earth",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "理学部 地球科学系",
+  "facultyShort": "理学部(地球科学系)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "系別募集（地球科学系）",
+  "quota": 23,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では29",
+  "hensachi": 60.0,
+  "kyoteRate": 83,
+  "bairitsu": 1.9,
+  "totalMax": 2350,
+  "kyoteMax": 750,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国150 数150 理150(2科目) 外150(R:L=3:1) 情報50 地歴・公民100(1科目)",
+  "kyoteNote": "合計750点",
+  "nijiBreakdown": "数600・理600(2科目)・英400",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1608.74
+   }
+  ],
+  "suitedFor": [
+   "地球・宇宙・地理に関心がある人",
+   "理科2科目の記述が得意な人",
+   "共テでも8割超を取れる人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=025"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-sci-bio",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "理学部 生物系",
+  "facultyShort": "理学部(生物系)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "系別募集（生物系）",
+  "quota": 26,
+  "quotaNote": "2027年度募集人員（Kei-Net）",
+  "hensachi": 60.0,
+  "kyoteRate": 83,
+  "bairitsu": 2.9,
+  "totalMax": 2350,
+  "kyoteMax": 750,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国150 数150 理150(2科目) 外150(R:L=3:1) 情報50 地歴・公民100(1科目)",
+  "kyoteNote": "合計750点",
+  "nijiBreakdown": "数600・理600(2科目)・英400",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1608.74
+   }
+  ],
+  "suitedFor": [
+   "生物学を専門に学びたい人",
+   "理科2科目の記述が得意な人",
+   "共テでも8割超を取れる人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=025"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-eng-mech",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "工学部 機械知能・航空工学科",
+  "facultyShort": "工学部(機械知能・航空)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科別募集",
+  "quota": 161,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では173",
+  "hensachi": 60.0,
+  "kyoteRate": 80,
+  "bairitsu": 2.6,
+  "totalMax": 2950,
+  "kyoteMax": 950,
+  "nijiMax": 2000,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R150・L50) 情報50",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数750・理750(物理・化学必須)・英500",
+  "nijiNote": "理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1958.49
+   }
+  ],
+  "suitedFor": [
+   "機械・航空・ロボットを学びたい人",
+   "物理・化学がそろって得意な人",
+   "数学の記述で差をつけたい人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約3倍（工学部）",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=045"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-eng-chembio",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "工学部 化学・バイオ工学科",
+  "facultyShort": "工学部(化学・バイオ)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科別募集",
+  "quota": 67,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では79",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.0,
+  "totalMax": 2950,
+  "kyoteMax": 950,
+  "nijiMax": 2000,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R150・L50) 情報50",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数750・理750(物理・化学必須)・英500",
+  "nijiNote": "理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1958.49
+   }
+  ],
+  "suitedFor": [
+   "化学・バイオ工学に興味がある人",
+   "物理・化学がそろって得意な人",
+   "数学の記述で差をつけたい人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約3倍（工学部）",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=045"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-eng-mat",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "工学部 材料科学総合学科",
+  "facultyShort": "工学部(材料科学総合)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科別募集",
+  "quota": 67,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では79",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 1.8,
+  "totalMax": 2950,
+  "kyoteMax": 950,
+  "nijiMax": 2000,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R150・L50) 情報50",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数750・理750(物理・化学必須)・英500",
+  "nijiNote": "理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1958.49
+   }
+  ],
+  "suitedFor": [
+   "材料・金属・半導体に興味がある人",
+   "物理・化学がそろって得意な人",
+   "2次比率約68%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約3倍（工学部）",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=045"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-eng-arch",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "工学部 建築・社会環境工学科",
+  "facultyShort": "工学部(建築・社会環境)",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科別募集",
+  "quota": 68,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では80",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.4,
+  "totalMax": 2950,
+  "kyoteMax": 950,
+  "nijiMax": 2000,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R150・L50) 情報50",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数750・理750(物理・化学必須)・英500",
+  "nijiNote": "理科は物理・化学指定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1958.49
+   }
+  ],
+  "suitedFor": [
+   "建築・都市・防災に興味がある人",
+   "物理・化学がそろって得意な人",
+   "数学の記述で差をつけたい人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "合格者平均点は学部全体（系・学科別ではない）の値",
+   "第1段階選抜: 約3倍（工学部）",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=045"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-agr",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "農学部",
+  "facultyShort": "農学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "農学部（学部一括）",
+  "quota": 92,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では105",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "bairitsu": 2.4,
+  "totalMax": 3050,
+  "kyoteMax": 950,
+  "nijiMax": 2100,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R150・L50) 情報50",
+  "kyoteNote": "合計950点",
+  "nijiBreakdown": "数700・理700(2科目)・英700",
+  "nijiNote": "2次国語なし・数理英が均等配点",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1984.91
+   }
+  ],
+  "suitedFor": [
+   "数・理・英を均等に得点できる人",
+   "生物・食料・環境に関心がある人",
+   "2次比率約69%で逆転を狙う人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "第1段階選抜: 約4倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）",
+   "学科は入学後に選択（学部一括募集）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-hs-nurs",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "医学部 保健学科 看護学専攻",
+  "facultyShort": "保健学科(看護学)",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 看護学専攻",
+  "quota": 38,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では48",
+  "hensachi": 52.5,
+  "kyoteRate": 65,
+  "bairitsu": 1.6,
+  "totalMax": 2700,
+  "kyoteMax": 1050,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民200(1科目)",
+  "kyoteNote": "合計1050点",
+  "nijiBreakdown": "数450(数Ⅲなし)・理450(2科目)・英450・面接300",
+  "nijiNote": "2次国語なし・面接あり（300点）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1531.15
+   }
+  ],
+  "suitedFor": [
+   "看護職を目指す人",
+   "数・理・英をバランスよく解ける人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "第1段階選抜: 約3倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=030"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-hs-rad",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "医学部 保健学科 放射線技術科学専攻",
+  "facultyShort": "保健学科(放射線技術科学)",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 放射線技術科学専攻",
+  "quota": 17,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では23",
+  "hensachi": 55.0,
+  "kyoteRate": 73,
+  "bairitsu": 1.8,
+  "totalMax": 2700,
+  "kyoteMax": 1050,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民200(1科目)",
+  "kyoteNote": "合計1050点",
+  "nijiBreakdown": "数450(数Ⅲ含む)・理450(2科目)・英450・面接300",
+  "nijiNote": "2次国語なし・面接あり（300点）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1677.33
+   }
+  ],
+  "suitedFor": [
+   "診療放射線技師を目指す人",
+   "物理・数学で得点できる人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "第1段階選抜: 約3倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=030"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ },
+ {
+  "id": "tohoku-hs-lab",
+  "univ": "東北大学",
+  "univShort": "東北大",
+  "faculty": "医学部 保健学科 検査技術科学専攻",
+  "facultyShort": "保健学科(検査技術科学)",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "保健学科 検査技術科学専攻",
+  "quota": 19,
+  "quotaNote": "2027年度募集人員（Kei-Net）。2026年度要項では23",
+  "hensachi": 55.0,
+  "kyoteRate": 73,
+  "bairitsu": 2.0,
+  "totalMax": 2700,
+  "kyoteMax": 1050,
+  "nijiMax": 1650,
+  "kyoteBreakdown": "国200 数200 理200(物・化・生から2) 外200(R150・L50) 情報50 地歴・公民200(1科目)",
+  "kyoteNote": "合計1050点",
+  "nijiBreakdown": "数450(数Ⅲ含む)・理450(2科目)・英450・面接300",
+  "nijiNote": "2次国語なし・面接あり（300点）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": null,
+    "avg": 1653.68
+   }
+  ],
+  "suitedFor": [
+   "臨床検査技師を目指す人",
+   "化学・生物で得点できる人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "東北大学は合格最低点を公表しておらず、合格者平均点のみ（Kei-Net掲載の2026年度値）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）",
+   "第1段階選抜: 約3倍",
+   "配点は東北大学2026年度一般選抜要項で確認（Kei-Net・パスナビ掲載の2027年度配点と同一）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1050/general/border_rate",
+   "https://search.keinet.ne.jp/1050/general/exam_subject",
+   "https://search.keinet.ne.jp/1050/general/exam_result",
+   "https://www.tnc.tohoku.ac.jp/images/yoko/2026_ippan.pdf",
+   "https://passnavi.obunsha.co.jp/univ/0100/subject/?facultyID=030"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質"
+ }
+]

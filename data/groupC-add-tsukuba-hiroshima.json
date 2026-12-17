@@ -1,0 +1,4105 @@
+[
+ {
+  "id": "tsukuba-sogo-ri2",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "総合選抜 理系Ⅱ",
+  "facultyShort": "総合選抜理系Ⅱ",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "総合選抜（2年次に学類決定）",
+  "quota": 49,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物化生地から2)・英500",
+  "nijiNote": "理科は2科目自由選択（物理必須ではない）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1568,
+    "avg": 1666.7
+   },
+   {
+    "year": 2025,
+    "min": 1577,
+    "avg": 1677.9
+   }
+  ],
+  "suitedFor": [
+   "生物・化学系も視野に入れたい人",
+   "英数理を均等に仕上げた人",
+   "入学後に専攻を決めたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-sogo-ri3",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "総合選抜 理系Ⅲ",
+  "facultyShort": "総合選抜理系Ⅲ",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "総合選抜（2年次に学類決定）",
+  "quota": 84,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数600・理400(物化生地から2)・英500",
+  "nijiNote": "数学の配点が最大",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1554,
+    "avg": 1663.2
+   },
+   {
+    "year": 2025,
+    "min": 1547,
+    "avg": 1664.0
+   }
+  ],
+  "suitedFor": [
+   "数学で差をつけたい人",
+   "理科は2科目自由に選びたい人",
+   "入学後に専攻を決めたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-hum",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人文・文化学群 人文学類",
+  "facultyShort": "人文学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 45,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 62.5,
+  "kyoteRate": 79,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2750,
+  "kyoteMax": 950,
+  "nijiMax": 1800,
+  "kyoteBreakdown": "国200 地歴公民200(2科目) 数200(IA・ⅡBC) 理100(基礎2or発展1) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "国600・英600・地歴または公民600(1科目)",
+  "nijiNote": "国語記述あり。2次は国英＋地歴公民",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1880,
+    "avg": 1990.4
+   },
+   {
+    "year": 2025,
+    "min": 1793,
+    "avg": 1903.0
+   }
+  ],
+  "suitedFor": [
+   "国語・英語の記述が得意な人",
+   "地歴公民を2次まで使える人",
+   "2次の比重が高い型が合う人"
+  ],
+  "footnotes": [
+   "第1段階選抜: なし（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-comp",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人文・文化学群 比較文化学類",
+  "facultyShort": "比較文化学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 35,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 62.5,
+  "kyoteRate": 81,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1830,
+  "kyoteMax": 630,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国180 地歴公民120(2科目) 数60 理60(基礎2or発展1) 英180(R144・L36) 情報30",
+  "kyoteNote": "共テは国英の比重が大きい",
+  "nijiBreakdown": "国400・英400・地歴または公民400(1科目)",
+  "nijiNote": "国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1288,
+    "avg": 1357.0
+   },
+   {
+    "year": 2025,
+    "min": 1236,
+    "avg": 1303.1
+   }
+  ],
+  "suitedFor": [
+   "国語・英語が得点源の人",
+   "数学の配点を抑えたい文系",
+   "地歴公民を2次まで使える人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-jpn",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人文・文化学群 日本語・日本文化学類",
+  "facultyShort": "日本語・日本文化学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 10,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 62.5,
+  "kyoteRate": 80,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 885,
+  "kyoteMax": 285,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国60 地歴公民60(2科目) 数60 理30(基礎2or発展1) 英60(L12) 情報15",
+  "kyoteNote": "合計285点",
+  "nijiBreakdown": "国200・英200・地歴200(地理探究・日本史探究・世界史探究から1)",
+  "nijiNote": "国語記述あり。2次比率が約68%",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 396,
+    "avg": 539.4
+   }
+  ],
+  "suitedFor": [
+   "2次の記述で逆転したい人",
+   "国語・英語が得点源の人",
+   "日本語・日本文化を学びたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: なし（Kei-Net）",
+   "2025年度前期の合否成績はKei-Netに掲載なし",
+   "募集人員が少なく年度による変動が大きい",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-intl",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "社会・国際学群 国際総合学類",
+  "facultyShort": "国際総合学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 36,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 62.5,
+  "kyoteRate": 80,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2650,
+  "kyoteMax": 1050,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国200 地歴公民200(1科目) 数200(IA・ⅡBC) 理200 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "英800・国/数/理/地歴から1科目800",
+  "nijiNote": "2科目型。英語必須＋1科目選択（理科選択も可）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1873,
+    "avg": 2017.0
+   },
+   {
+    "year": 2025,
+    "min": 1980,
+    "avg": 2072.9
+   }
+  ],
+  "suitedFor": [
+   "英語が最大の武器の人",
+   "得意な1科目で勝負したい人",
+   "文理どちらからも受けたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-math",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "理工学群 数学類",
+  "facultyShort": "数学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 20,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物理必須＋化生地から1)・英500",
+  "nijiNote": "物理必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1543,
+    "avg": 1664.1
+   },
+   {
+    "year": 2025,
+    "min": 1654,
+    "avg": 1726.9
+   }
+  ],
+  "suitedFor": [
+   "数学を専門的に学びたい人",
+   "物理も含め英数理を仕上げた人",
+   "2次の記述数学が得意な人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "2026年度募集人員は21（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-phys",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "理工学群 物理学類",
+  "facultyShort": "物理学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 20,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物理必須＋化生地から1)・英500",
+  "nijiNote": "物理必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1683,
+    "avg": 1814.9
+   },
+   {
+    "year": 2025,
+    "min": 1726,
+    "avg": 1799.7
+   }
+  ],
+  "suitedFor": [
+   "物理が最大の得点源の人",
+   "英数理を均等に仕上げた人",
+   "基礎物理学を究めたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約10倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-chem",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "理工学群 化学類",
+  "facultyShort": "化学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 23,
+  "quotaNote": "2027年度（Kei-Net・大学公表の変更点）",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(化学必須＋物生地から1)・英500",
+  "nijiNote": "化学必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1601,
+    "avg": 1749.7
+   },
+   {
+    "year": 2025,
+    "min": 1669,
+    "avg": 1750.7
+   }
+  ],
+  "suitedFor": [
+   "化学が得意な人",
+   "英数理を均等に仕上げた人",
+   "物理以外の理科で勝負したい人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "2027年度から前期募集人員18→23、後期日程は廃止（大学公表）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/08/R9_nyusi_henkouten_202608ide.pdf"
+  ]
+ },
+ {
+  "id": "tsukuba-appl",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "理工学群 応用理工学類",
+  "facultyShort": "応用理工学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 49,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2450,
+  "kyoteMax": 950,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物理必須＋化生地から1)・英500",
+  "nijiNote": "物理必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1614,
+    "avg": 1722.8
+   },
+   {
+    "year": 2025,
+    "min": 1583,
+    "avg": 1724.4
+   }
+  ],
+  "suitedFor": [
+   "材料・電子・量子系に興味がある人",
+   "物理が得意な人",
+   "英数理を均等に仕上げた人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-sk",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "理工学群 社会工学類",
+  "facultyShort": "社会工学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 60,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2050,
+  "kyoteMax": 1050,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国200 地歴公民200(1科目) 数200(IA・ⅡBC) 理200(1科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・英500",
+  "nijiNote": "2次は数学・英語の2科目（理科なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1428,
+    "avg": 1495.1
+   },
+   {
+    "year": 2025,
+    "min": 1393,
+    "avg": 1485.2
+   }
+  ],
+  "suitedFor": [
+   "2次で理科を使いたくない人",
+   "数学・英語が得点源の人",
+   "経営・都市計画に興味がある人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-bio",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "生命環境学群 生物学類",
+  "facultyShort": "生物学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 18,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 900,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国190 地歴公民95(1科目) 数190(IA・ⅡBC) 理190(2科目) 英190(R152・L38) 情報45",
+  "kyoteNote": "",
+  "nijiBreakdown": "数300・理300(物化生地から2)・英300",
+  "nijiNote": "共テと2次が1:1",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1267,
+    "avg": 1345.4
+   },
+   {
+    "year": 2025,
+    "min": 1221,
+    "avg": 1307.9
+   }
+  ],
+  "suitedFor": [
+   "生物学を幅広く学びたい人",
+   "共テと2次を均等に戦う人",
+   "英数理を均等に仕上げた人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-bres",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "生命環境学群 生物資源学類",
+  "facultyShort": "生物資源学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 49,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1850,
+  "kyoteMax": 950,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国180 地歴公民180(1科目) 数180(IA・ⅡBC) 理180(発展1科目) 英180(R144・L36) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数300・英300・理科2科目(各150)または理科1科目150＋地理150",
+  "nijiNote": "2次で地理（地理探究）も選択可",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1201,
+    "avg": 1284.7
+   },
+   {
+    "year": 2025,
+    "min": 1240,
+    "avg": 1303.9
+   }
+  ],
+  "suitedFor": [
+   "農学・食料・環境に興味がある人",
+   "地理を2次で使いたい理系",
+   "共テの比重が高めの型が合う人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 約5倍（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-earth",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "生命環境学群 地球学類",
+  "facultyShort": "地球学類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 21,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2050,
+  "kyoteMax": 950,
+  "nijiMax": 1100,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・英300・理科2科目(各200)または理科1科目200＋地理200",
+  "nijiNote": "2次で地理（地理探究）も選択可",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1359,
+    "avg": 1456.4
+   },
+   {
+    "year": 2025,
+    "min": 1347,
+    "avg": 1419.7
+   }
+  ],
+  "suitedFor": [
+   "地球科学・地理学に興味がある人",
+   "地理を2次で使いたい理系",
+   "数学で得点を稼げる人"
+  ],
+  "footnotes": [
+   "第1段階選抜: なし（Kei-Net）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-edu",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人間学群 教育学類",
+  "facultyShort": "教育学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 20,
+  "quotaNote": "2027年度（ベネッセ掲載）",
+  "hensachi": 65.0,
+  "kyoteRate": 80,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1060,
+  "kyoteMax": 530,
+  "nijiMax": 530,
+  "kyoteBreakdown": "国100 地歴公民100(1科目) 数100(IA・ⅡBC) 理100(基礎2or発展1) 英100(L20) 情報30",
+  "kyoteNote": "共テと2次が1:1",
+  "nijiBreakdown": "国・数・英・地歴・公民・理から2科目（各265）",
+  "nijiNote": "2科目選択型（選択の詳細は要項で確認）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 761,
+    "avg": 810.2
+   },
+   {
+    "year": 2025,
+    "min": 775,
+    "avg": 820.0
+   }
+  ],
+  "suitedFor": [
+   "得意な2科目で勝負したい人",
+   "文理どちらからも受けたい人",
+   "共テ8割を安定させられる人"
+  ],
+  "footnotes": [
+   "第1段階選抜あり（倍率は要項で確認）",
+   "個別は2科目×265点（ベネッセ掲載）。パスナビは「1科目選択・265点」と記載しており表記が一致しないため要確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1100/nyushi/ningen/"
+  ]
+ },
+ {
+  "id": "tsukuba-psych",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人間学群 心理学類",
+  "facultyShort": "心理学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 26,
+  "quotaNote": "2027年度（ベネッセ掲載）",
+  "hensachi": 62.5,
+  "kyoteRate": 81,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1060,
+  "kyoteMax": 530,
+  "nijiMax": 530,
+  "kyoteBreakdown": "国100 地歴公民100(1科目) 数100(IA・ⅡBC) 理100(基礎2or発展1) 英100(L20) 情報30",
+  "kyoteNote": "共テと2次が1:1",
+  "nijiBreakdown": "国・数・英・地歴・公民・理から2科目（各265）",
+  "nijiNote": "2科目選択型（選択の詳細は要項で確認）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 780,
+    "avg": 816.3
+   },
+   {
+    "year": 2025,
+    "min": 785,
+    "avg": 826.2
+   }
+  ],
+  "suitedFor": [
+   "心理学を専門的に学びたい人",
+   "得意な2科目で勝負したい人",
+   "共テ8割超を取れる人"
+  ],
+  "footnotes": [
+   "第1段階選抜あり（倍率は要項で確認）",
+   "個別は2科目×265点（ベネッセ掲載）。パスナビは「1科目選択・265点」と記載しており表記が一致しないため要確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1100/nyushi/ningen/"
+  ]
+ },
+ {
+  "id": "tsukuba-disab",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "人間学群 障害科学類",
+  "facultyShort": "障害科学類",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 16,
+  "quotaNote": "2027年度（ベネッセ掲載）",
+  "hensachi": 62.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1060,
+  "kyoteMax": 530,
+  "nijiMax": 530,
+  "kyoteBreakdown": "国100 地歴公民100(1科目) 数100(IA・ⅡBC) 理100(基礎2or発展1) 英100(L20) 情報30",
+  "kyoteNote": "共テと2次が1:1",
+  "nijiBreakdown": "国・数・英・地歴・公民・理から2科目（各265）",
+  "nijiNote": "2科目選択型（選択の詳細は要項で確認）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 722,
+    "avg": 769.5
+   },
+   {
+    "year": 2025,
+    "min": 759,
+    "avg": 793.8
+   }
+  ],
+  "suitedFor": [
+   "障害科学・特別支援に関心ある人",
+   "得意な2科目で勝負したい人",
+   "文理どちらからも受けたい人"
+  ],
+  "footnotes": [
+   "第1段階選抜あり（倍率は要項で確認）",
+   "個別は2科目×265点（ベネッセ掲載）。パスナビは「1科目選択・265点」と記載しており表記が一致しないため要確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://manabi.benesse.ne.jp/daigaku/school/1100/nyushi/ningen/"
+  ]
+ },
+ {
+  "id": "tsukuba-media",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "情報学群 情報メディア創成学類",
+  "facultyShort": "情報メディア創成学類",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 22,
+  "quotaNote": "2026年度募集人員（Kei-Net）。2027年度は要項で確認",
+  "hensachi": 57.5,
+  "kyoteRate": 81,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(2科目) 英200(R160・L40) 情報100",
+  "kyoteNote": "共テ比率が高い（約56%）",
+  "nijiBreakdown": "数400・英400",
+  "nijiNote": "2次は数学・英語のみ（理科なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1264,
+    "avg": 1356.7
+   },
+   {
+    "year": 2025,
+    "min": 1299,
+    "avg": 1381.8
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を取れる人",
+   "2次は数学・英語に絞りたい人",
+   "メディア・コンテンツに興味ある人"
+  ],
+  "footnotes": [
+   "第1段階選抜: 倍率は要項で確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/"
+  ]
+ },
+ {
+  "id": "tsukuba-klis",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "情報学群 知識情報・図書館学類",
+  "facultyShort": "知識情報・図書館学類",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 16,
+  "quotaNote": "2027年度（大学公表の変更点：前期0→16名）",
+  "hensachi": 60.0,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": null,
+  "bairitsuYear": "",
+  "bairitsuType": "実質",
+  "totalMax": 1700,
+  "kyoteMax": 1000,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 英200(L40) 情報100 地歴公民・理科から3科目(各100)",
+  "kyoteNote": "地歴公民1科目選択時は理科発展2科目",
+  "nijiBreakdown": "英300・面接400",
+  "nijiNote": "面接の前に600字以内の小作文（面接の参考）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "共テで高得点を取れる人",
+   "面接で志望を語れる人",
+   "情報と図書館・知識に関心ある人"
+  ],
+  "footnotes": [
+   "2027年度から前期日程（学類別）を実施、後期日程は廃止（大学公表）",
+   "前期の過去の合否成績・倍率はなし",
+   "面接・小作文の内容はパスナビ・大学選抜要項による",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "none",
+   "bairitsu": "none"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/08/R9_nyusi_henkouten_202608ide.pdf",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/R9_senbatu_sec.pdf"
+  ]
+ },
+ {
+  "id": "tsukuba-nurs",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "医学群 看護学類",
+  "facultyShort": "看護学類",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 37,
+  "quotaNote": "2026年度募集人員（Kei-Net）。2027年度は要項で確認",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1750,
+  "kyoteMax": 950,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 英200(L40) 情報50 地歴公民100・理科100（地歴公民・理科から計3科目）",
+  "kyoteNote": "地歴公民1科目選択時は理科発展2科目",
+  "nijiBreakdown": "英300・面接300・国語または理科200",
+  "nijiNote": "面接あり（配点300）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1122,
+    "avg": 1202.8
+   },
+   {
+    "year": 2025,
+    "min": 1208,
+    "avg": 1287.8
+   }
+  ],
+  "suitedFor": [
+   "面接で看護への志望を語れる人",
+   "英語が得意な人",
+   "国語か理科の得意な方で戦う人"
+  ],
+  "footnotes": [
+   "面接は看護学を志向する動機・適性等を総合判断（大学選抜要項）",
+   "第1段階選抜: 倍率は要項で確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/R9_senbatu_sec.pdf"
+  ]
+ },
+ {
+  "id": "tsukuba-medsci",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "医学群 医療科学類",
+  "facultyShort": "医療科学類",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "学類別",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（Kei-Net）。2027年度は要項で確認",
+  "hensachi": 57.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1750,
+  "kyoteMax": 950,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数200(IA・ⅡBC) 理200(物化生から2) 英200(L40) 情報50",
+  "kyoteNote": "",
+  "nijiBreakdown": "数200・理200(物化生から2)・英200・面接200",
+  "nijiNote": "面接あり（配点200）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1189,
+    "avg": 1257.6
+   },
+   {
+    "year": 2025,
+    "min": 1228,
+    "avg": 1281.7
+   }
+  ],
+  "suitedFor": [
+   "臨床検査・医療研究に興味ある人",
+   "英数理を均等に仕上げた人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "面接は医療を志向する動機・適性等を総合判断（大学選抜要項）",
+   "第1段階選抜: 倍率は要項で確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/R9_senbatu_sec.pdf"
+  ]
+ },
+ {
+  "id": "tsukuba-art",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "芸術専門学群",
+  "facultyShort": "芸術専門学群",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "専門学群一括",
+  "quota": null,
+  "quotaNote": "前期募集人員は未確認（要項で確認）",
+  "hensachi": null,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 3.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1460,
+  "kyoteMax": 730,
+  "nijiMax": 730,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数100(1科目) 理100(基礎2or発展1) 英200(L40) 情報30",
+  "kyoteNote": "",
+  "nijiBreakdown": "実技730（午前：論述または鉛筆デッサン／午後：論述・デッサン・平面構成・書などから1）",
+  "nijiNote": "学科試験なし。実技検査のみ",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1071,
+    "avg": 1152.9
+   },
+   {
+    "year": 2025,
+    "min": 1096,
+    "avg": 1172.9
+   }
+  ],
+  "suitedFor": [
+   "デッサンや論述の実技に自信がある人",
+   "学科の2次試験を避けたい人",
+   "美術・デザインを専門に学びたい人"
+  ],
+  "footnotes": [
+   "河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "実技の科目・配点の内訳は大学選抜要項・パスナビで確認",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/R9_senbatu_sec.pdf"
+  ]
+ },
+ {
+  "id": "tsukuba-pe",
+  "univ": "筑波大学",
+  "univShort": "筑波大",
+  "faculty": "体育専門学群",
+  "facultyShort": "体育専門学群",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "専門学群一括",
+  "quota": 130,
+  "quotaNote": "2026年度募集人員（Kei-Net）。2027年度は要項で確認",
+  "hensachi": null,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1480,
+  "kyoteMax": 740,
+  "nijiMax": 740,
+  "kyoteBreakdown": "国200 地歴公民100(1科目) 数100(1科目) 理100(基礎2or発展1) 英200(L40) 情報40",
+  "kyoteNote": "",
+  "nijiBreakdown": "論述100・実技640（実技①440・実技②200）",
+  "nijiNote": "学科試験なし。保健体育理論の論述と実技",
+  "hasInterview": false,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1133,
+    "avg": 1178.3
+   },
+   {
+    "year": 2025,
+    "min": 1144,
+    "avg": 1197.7
+   }
+  ],
+  "suitedFor": [
+   "競技実績・実技に自信がある人",
+   "体育理論の論述に備えられる人",
+   "共テで国語・英語を稼げる人"
+  ],
+  "footnotes": [
+   "河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "実技①②は競技種目から選択（大学選抜要項）",
+   "共テ情報は25点＋得点×0.75で換算した後、各学類の配点に換算",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1085/general/border_rate",
+   "https://search.keinet.ne.jp/1085/general/exam_subject",
+   "https://search.keinet.ne.jp/1085/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0160/subject/",
+   "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/R9_senbatu_sec.pdf"
+  ]
+ },
+ {
+  "id": "hiroshima-econ",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "経済学部 経済学科（昼間コース）",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 95,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 55.0,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 地歴公民200 数200(IA・ⅡBC) 理100 英200(R100・L100) 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英400・数400",
+  "nijiNote": "2次は英語・数学（国語なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1214,
+    "avg": 1285.0
+   },
+   {
+    "year": 2025,
+    "min": 1117,
+    "avg": 1175.3
+   }
+  ],
+  "suitedFor": [
+   "数学が得意な文系",
+   "英語・数学で2次を戦いたい人",
+   "共テ型で幅広く得点できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "夜間主コースは別募集（本アプリ未収録）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-elem",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第一類（学校教育系） 初等教育学",
+  "facultyShort": "初等教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 100,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 66,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "文科系: 国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)／理科系: 理200(2科目)・地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1156,
+    "avg": 1238.8
+   },
+   {
+    "year": 2025,
+    "min": 1129,
+    "avg": 1218.2
+   }
+  ],
+  "suitedFor": [
+   "小学校教員を目指す人",
+   "得意な2科目を選んで戦う人",
+   "文理どちらからも受けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "合否成績は文科系型の値。理科系型は2026年度 最低1159・平均1239.3／2025年度 最低1155・平均1255.6（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-sne",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第一類（学校教育系） 特別支援教育学",
+  "facultyShort": "特別支援教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 22,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 63,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "文科系: 国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)／理科系: 理200(2科目)・地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1115,
+    "avg": 1181.7
+   },
+   {
+    "year": 2025,
+    "min": 1069,
+    "avg": 1172.4
+   }
+  ],
+  "suitedFor": [
+   "特別支援教育を学びたい人",
+   "得意な2科目を選んで戦う人",
+   "文理どちらからも受けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "合否成績は文科系型の値（理科系型は合格者10名未満のため非公表）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-sci",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第二類（科学文化教育系） 理科教育学",
+  "facultyShort": "理科教育学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 17,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数300・理500(2科目)",
+  "nijiNote": "理科重視。2次に英語・国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1135,
+    "avg": 1235.7
+   },
+   {
+    "year": 2025,
+    "min": 1125,
+    "avg": 1227.8
+   }
+  ],
+  "suitedFor": [
+   "理科2科目が得点源の人",
+   "理科の教員を目指す人",
+   "2次で英語を使いたくない人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-math",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第二類（科学文化教育系） 数学教育学",
+  "facultyShort": "数学教育学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 15,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数600・理200(1科目)",
+  "nijiNote": "数学重視。2次に英語・国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1206,
+    "avg": 1335.6
+   },
+   {
+    "year": 2025,
+    "min": 1171,
+    "avg": 1294.7
+   }
+  ],
+  "suitedFor": [
+   "数学が最大の得点源の人",
+   "数学の教員を目指す人",
+   "2次で英語を使いたくない人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-tech",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第二類（科学文化教育系） 技術情報教育学",
+  "facultyShort": "技術情報教育学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 11,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 47.5,
+  "kyoteRate": 62,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理400(1科目)",
+  "nijiNote": "2次に英語・国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1114,
+    "avg": 1196.3
+   },
+   {
+    "year": 2025,
+    "min": 1016,
+    "avg": 1162.0
+   }
+  ],
+  "suitedFor": [
+   "技術・情報科の教員を目指す人",
+   "数学と理科1科目で戦いたい人",
+   "2次で英語を使いたくない人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-soc",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第二類（科学文化教育系） 社会認識教育学",
+  "facultyShort": "社会認識教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 13,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①（理科基礎）・②（理科発展）から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1287,
+    "avg": 1348.4
+   },
+   {
+    "year": 2025,
+    "min": 1169,
+    "avg": 1257.5
+   }
+  ],
+  "suitedFor": [
+   "社会科の教員を目指す人",
+   "地歴公民を共テで稼げる人",
+   "得意な2科目を選んで戦う人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-jlit",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第三類（言語文化教育系） 国語文化教育学",
+  "facultyShort": "国語文化教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 17,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 55.0,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "国400(必須)・数または英400",
+  "nijiNote": "国語記述あり（必須）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1181,
+    "avg": 1273.4
+   },
+   {
+    "year": 2025,
+    "min": 1205,
+    "avg": 1275.1
+   }
+  ],
+  "suitedFor": [
+   "国語の記述が得意な人",
+   "国語の教員を目指す人",
+   "英語か数学の得意な方で戦う人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-eng",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第三類（言語文化教育系） 英語文化教育学",
+  "facultyShort": "英語文化教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 13,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "英600・国200",
+  "nijiNote": "英語重視。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1286,
+    "avg": 1341.3
+   },
+   {
+    "year": 2025,
+    "min": 1128,
+    "avg": 1240.5
+   }
+  ],
+  "suitedFor": [
+   "英語が最大の武器の人",
+   "英語の教員を目指す人",
+   "数学の2次を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-jle",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第三類（言語文化教育系） 日本語・日本文化教育学",
+  "facultyShort": "日本語・日本文化教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 15,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 66,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1186,
+    "avg": 1232.5
+   },
+   {
+    "year": 2025,
+    "min": 1081,
+    "avg": 1173.0
+   }
+  ],
+  "suitedFor": [
+   "日本語教育に関心がある人",
+   "得意な2科目を選んで戦う人",
+   "共テで地歴公民を稼げる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-multi",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第三類（言語文化教育系） 多文化・グローバル教育学",
+  "facultyShort": "多文化・グローバル教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 4,
+  "quotaNote": "2027年度（Kei-Net。文科系・理科系の内訳は要項で確認）",
+  "hensachi": 55.0,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "文科系: 国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)／理科系: 理200(2科目)・地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択（理科系は2027年度新規：パスナビ）",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "多文化共生・国際教育に関心ある人",
+   "得意な2科目を選んで戦う人",
+   "文理どちらからも受けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "合否成績は合格者10名未満のため非公表（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-pe",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第四類（生涯活動教育系） 健康スポーツ教育学",
+  "facultyShort": "健康スポーツ教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 18,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": null,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1200,
+  "kyoteMax": 800,
+  "nijiMax": 400,
+  "kyoteBreakdown": "国200 数100(1科目) 理100 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "パターン①（理科基礎）・②（理科発展）から選択",
+  "nijiBreakdown": "実技400",
+  "nijiNote": "学科試験なし。実技のみ",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 916,
+    "avg": 955.7
+   },
+   {
+    "year": 2025,
+    "min": 950,
+    "avg": 972.1
+   }
+  ],
+  "suitedFor": [
+   "運動・競技の実技に自信がある人",
+   "保健体育の教員を目指す人",
+   "学科の2次試験を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-home",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第四類（生涯活動教育系） 家政教育学",
+  "facultyShort": "家政教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 12,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 64,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1087,
+    "avg": 1163.4
+   },
+   {
+    "year": 2025,
+    "min": 1034,
+    "avg": 1087.3
+   }
+  ],
+  "suitedFor": [
+   "家庭科の教員を目指す人",
+   "得意な2科目を選んで戦う人",
+   "衣食住・生活科学に関心ある人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-music",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第四類（生涯活動教育系） 音楽教育学",
+  "facultyShort": "音楽教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 16,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": null,
+  "kyoteRate": 63,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1300,
+  "kyoteMax": 800,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国200 数100(1科目) 理100 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "実技500",
+  "nijiNote": "学科試験なし。実技のみ",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 802,
+    "avg": 901.3
+   },
+   {
+    "year": 2025,
+    "min": 860,
+    "avg": 927.2
+   }
+  ],
+  "suitedFor": [
+   "演奏など音楽の実技に自信ある人",
+   "音楽の教員を目指す人",
+   "学科の2次試験を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-art",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第四類（生涯活動教育系） 美術教育学",
+  "facultyShort": "美術教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 5,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": null,
+  "kyoteRate": 61,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1300,
+  "kyoteMax": 800,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国200 数100(1科目) 理100 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "実技500",
+  "nijiNote": "学科試験なし。実技のみ",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "デッサン等の実技に自信がある人",
+   "美術の教員を目指す人",
+   "学科の2次試験を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "合否成績は合格者10名未満のため非公表（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-ped",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第五類（人間形成基礎系） 教育学",
+  "facultyShort": "教育学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 20,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1600,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国400 数400(IA・ⅡBC) 英400(R200・L200) 情報100 ／文科系: 理100・地歴公民200(2科目)／理科系: 理200(2科目)・地歴公民100(1科目)",
+  "kyoteNote": "共テ比率が高い（約67%）。文科系①②・理科系から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1668,
+    "avg": 1753.0
+   },
+   {
+    "year": 2025,
+    "min": 1578,
+    "avg": 1723.5
+   }
+  ],
+  "suitedFor": [
+   "共テで高得点を取れる人",
+   "教育学を学問として学びたい人",
+   "得意な2科目を選んで戦う人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "合否成績は文科系型の値（理科系型は合格者10名未満のため非公表）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-edu-psy",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "教育学部 第五類（人間形成基礎系） 心理学",
+  "facultyShort": "心理学",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "コース・プログラム",
+  "quota": 16,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 57.5,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "パターン①・②から選択",
+  "nijiBreakdown": "国・数・英から2科目（各400）",
+  "nijiNote": "2次は国数英から2科目選択",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1248,
+    "avg": 1300.2
+   },
+   {
+    "year": 2025,
+    "min": 1205,
+    "avg": 1262.1
+   }
+  ],
+  "suitedFor": [
+   "心理学を学びたい人",
+   "得意な2科目を選んで戦う人",
+   "共テで地歴公民を稼げる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=015"
+  ]
+ },
+ {
+  "id": "hiroshima-sci-math",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "理学部 数学科",
+  "facultyShort": "理学部数学科",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 26,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1000,
+  "nijiMax": 1400,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数700・理350(2科目)・英350",
+  "nijiNote": "数学の配点が半分",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1422,
+    "avg": 1565.7
+   },
+   {
+    "year": 2025,
+    "min": 1320,
+    "avg": 1456.5
+   }
+  ],
+  "suitedFor": [
+   "数学が最大の得点源の人",
+   "数学を専門的に学びたい人",
+   "2次の記述数学が得意な人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "共テ理科は基礎科目での代替可の旨の注記あり（Kei-Net、要項で確認）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=030"
+  ]
+ },
+ {
+  "id": "hiroshima-sci-phys",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "理学部 物理学科",
+  "facultyShort": "理学部物理学科",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 36,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1000,
+  "nijiMax": 1400,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物理350必須＋1科目150)・英400",
+  "nijiNote": "物理の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1410,
+    "avg": 1512.2
+   },
+   {
+    "year": 2025,
+    "min": 1427,
+    "avg": 1491.4
+   }
+  ],
+  "suitedFor": [
+   "物理が最大の得点源の人",
+   "数学と物理で稼ぎたい人",
+   "基礎物理学を学びたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=030"
+  ]
+ },
+ {
+  "id": "hiroshima-sci-chem",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "理学部 化学科",
+  "facultyShort": "理学部化学科",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 39,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 47.5,
+  "kyoteRate": 65,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1000,
+  "nijiMax": 1400,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理600(化学必須＋1科目)・英400",
+  "nijiNote": "理科の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1380,
+    "avg": 1511.1
+   },
+   {
+    "year": 2025,
+    "min": 1348,
+    "avg": 1471.3
+   }
+  ],
+  "suitedFor": [
+   "化学が得意な人",
+   "理科2科目で稼ぎたい人",
+   "共テより2次で勝負したい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=030"
+  ]
+ },
+ {
+  "id": "hiroshima-sci-bio",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "理学部 生物科学科",
+  "facultyShort": "理学部生物科学科",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 29,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 55.0,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1000,
+  "nijiMax": 1400,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理600(2科目)・英400",
+  "nijiNote": "理科の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1339,
+    "avg": 1489.9
+   },
+   {
+    "year": 2025,
+    "min": 1390,
+    "avg": 1472.8
+   }
+  ],
+  "suitedFor": [
+   "生物が得意な人",
+   "理科2科目で稼ぎたい人",
+   "生命科学を基礎から学びたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=030"
+  ]
+ },
+ {
+  "id": "hiroshima-sci-earth",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "理学部 地球惑星システム学科",
+  "facultyShort": "理学部地球惑星",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 15,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2400,
+  "kyoteMax": 1000,
+  "nijiMax": 1400,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理600(2科目)・英400",
+  "nijiNote": "理科の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1330,
+    "avg": 1464.0
+   },
+   {
+    "year": 2025,
+    "min": 1354,
+    "avg": 1463.9
+   }
+  ],
+  "suitedFor": [
+   "地球・惑星科学に興味がある人",
+   "理科2科目で稼ぎたい人",
+   "共テより2次で勝負したい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=030"
+  ]
+ },
+ {
+  "id": "hiroshima-eng-1",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "工学部 第一類（機械・輸送・材料・エネルギー系）",
+  "facultyShort": "工学部第一類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "類",
+  "quota": 122,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2600,
+  "kyoteMax": 1000,
+  "nijiMax": 1600,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(物理・化学) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "共テ理科は物理・化学",
+  "nijiBreakdown": "数600・理600(物理・化学)・英400",
+  "nijiNote": "数学・理科の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1494,
+    "avg": 1619.4
+   },
+   {
+    "year": 2025,
+    "min": 1426,
+    "avg": 1576.9
+   }
+  ],
+  "suitedFor": [
+   "機械・材料・エネルギーに関心ある人",
+   "数学と物理・化学で稼げる人",
+   "英語より理数で勝負したい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=050"
+  ]
+ },
+ {
+  "id": "hiroshima-eng-3",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "工学部 第三類（応用化学・生物工学・化学工学系）",
+  "facultyShort": "工学部第三類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "類",
+  "quota": 80,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2050,
+  "kyoteMax": 850,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国100 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民50(1科目)",
+  "kyoteNote": "共テ国語・地歴公民の配点が小さい",
+  "nijiBreakdown": "数400・理400(物理・化学)・英400",
+  "nijiNote": "",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1176,
+    "avg": 1289.2
+   },
+   {
+    "year": 2025,
+    "min": 1161,
+    "avg": 1265.6
+   }
+  ],
+  "suitedFor": [
+   "化学・生物工学に関心がある人",
+   "国語・社会が苦手な理系",
+   "英数理を均等に仕上げた人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=050"
+  ]
+ },
+ {
+  "id": "hiroshima-eng-4",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "工学部 第四類（建設・環境系）",
+  "facultyShort": "工学部第四類",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "類",
+  "quota": 72,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 52.5,
+  "kyoteRate": 69,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理400(物理・化学)・英400",
+  "nijiNote": "",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1345,
+    "avg": 1433.3
+   },
+   {
+    "year": 2025,
+    "min": 1307,
+    "avg": 1372.4
+   }
+  ],
+  "suitedFor": [
+   "建築・土木・環境に関心がある人",
+   "英数理を均等に仕上げた人",
+   "共テでも安定して得点できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=050"
+  ]
+ },
+ {
+  "id": "hiroshima-eng-sp",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "工学部 工学特別コース",
+  "facultyShort": "工学特別コース",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "コース",
+  "quota": 30,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 66,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2500,
+  "kyoteMax": 1000,
+  "nijiMax": 1500,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数500・理500(物化生から2)・英500",
+  "nijiNote": "",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1400,
+    "avg": 1482.8
+   },
+   {
+    "year": 2025,
+    "min": 1396,
+    "avg": 1496.1
+   }
+  ],
+  "suitedFor": [
+   "入学後に専門を選びたい人",
+   "英数理を均等に仕上げた人",
+   "生物も2次で使いたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=050"
+  ]
+ },
+ {
+  "id": "hiroshima-agri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "生物生産学部 生物生産学科",
+  "facultyShort": "生物生産学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学部一括",
+  "quota": 67,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2000,
+  "kyoteMax": 1000,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数200・理600・英200",
+  "nijiNote": "理科の比重が大きい（科目数は要項で確認）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1167,
+    "avg": 1269.4
+   },
+   {
+    "year": 2025,
+    "min": 1253,
+    "avg": 1315.4
+   }
+  ],
+  "suitedFor": [
+   "理科が最大の得点源の人",
+   "食料・農学・水産に関心ある人",
+   "共テと2次を均等に戦う人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次理科の科目数・内訳はKei-Netの表から読み取れず要項で確認",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-nurs-bun",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 看護学専攻（文科系）",
+  "facultyShort": "看護学（文系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推26」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 52.5,
+  "kyoteRate": 64,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "国400・英400",
+  "nijiNote": "国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1136,
+    "avg": 1207.6
+   },
+   {
+    "year": 2025,
+    "min": 1050,
+    "avg": 1150.1
+   }
+  ],
+  "suitedFor": [
+   "国語・英語が得点源の人",
+   "看護師を目指す文系の人",
+   "数学の2次を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-nurs-ri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 看護学専攻（理科系）",
+  "facultyShort": "看護学（理系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推26」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 52.5,
+  "kyoteRate": 65,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(物化生から2) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "数400・英400",
+  "nijiNote": "2次に理科なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1063,
+    "avg": 1142.8
+   },
+   {
+    "year": 2025,
+    "min": 1001,
+    "avg": 1081.4
+   }
+  ],
+  "suitedFor": [
+   "数学・英語が得点源の人",
+   "看護師を目指す理系の人",
+   "2次で理科を使いたくない人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-pt-bun",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 理学療法学専攻（文科系）",
+  "facultyShort": "理学療法学（文系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推13」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 52.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "国400・英400・面接（段階評価）",
+  "nijiNote": "国語記述あり・面接あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2025,
+    "min": 1076,
+    "avg": 1155.6
+   }
+  ],
+  "suitedFor": [
+   "理学療法士を目指す人",
+   "国語・英語が得点源の人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "面接は段階評価（配点なし）。面接員全員が「不可」の場合は総合点に関係なく不合格（パスナビ）",
+   "合否は文科系・理科系の区別なく総合点で判定（Kei-Net）",
+   "2026年度の合否成績は合格者10名未満のため非公表",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-pt-ri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 理学療法学専攻（理科系）",
+  "facultyShort": "理学療法学（理系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推14」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 52.5,
+  "kyoteRate": 65,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(物化生から2) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "数400・英400・面接（段階評価）",
+  "nijiNote": "面接あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 994,
+    "avg": 1127.0
+   },
+   {
+    "year": 2025,
+    "min": 1043,
+    "avg": 1137.4
+   }
+  ],
+  "suitedFor": [
+   "理学療法士を目指す人",
+   "数学・英語が得点源の人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "面接は段階評価（配点なし）。面接員全員が「不可」の場合は総合点に関係なく不合格（パスナビ）",
+   "合否は文科系・理科系の区別なく総合点で判定（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-ot-bun",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 作業療法学専攻（文科系）",
+  "facultyShort": "作業療法学（文系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推10」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 45.0,
+  "kyoteRate": 59,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "国400・英400・面接（段階評価）",
+  "nijiNote": "国語記述あり・面接あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 819,
+    "avg": 1085.0
+   },
+   {
+    "year": 2025,
+    "min": 861,
+    "avg": 998.7
+   }
+  ],
+  "suitedFor": [
+   "作業療法士を目指す人",
+   "国語・英語が得点源の人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "面接は段階評価（配点なし）。面接員全員が「不可」の場合は総合点に関係なく不合格（パスナビ）",
+   "合否は文科系・理科系の区別なく総合点で判定（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-hs-ot-ri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "医学部 保健学科 作業療法学専攻（理科系）",
+  "facultyShort": "作業療法学（理系型）",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推10」。文科系・理科系の内訳は要項で確認",
+  "hensachi": 45.0,
+  "kyoteRate": 61,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(物化生から2) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "数400・英400・面接（段階評価）",
+  "nijiNote": "面接あり",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 814,
+    "avg": 975.0
+   },
+   {
+    "year": 2025,
+    "min": 821,
+    "avg": 938.1
+   }
+  ],
+  "suitedFor": [
+   "作業療法士を目指す人",
+   "数学・英語が得点源の人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次でいずれかの科目が専攻受験者平均点の60%未満の場合は不合格（パスナビ）",
+   "面接は段階評価（配点なし）。面接員全員が「不可」の場合は総合点に関係なく不合格（パスナビ）",
+   "合否は文科系・理科系の区別なく総合点で判定（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=035"
+  ]
+ },
+ {
+  "id": "hiroshima-oral-hyg",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "歯学部 口腔健康科学科 口腔保健学専攻",
+  "facultyShort": "口腔保健学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": 13,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 50.0,
+  "kyoteRate": 62,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1500,
+  "kyoteMax": 900,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国200 数100(1科目) 英200(R100・L100) 情報100 地歴公民・理科から3科目(各100)",
+  "kyoteNote": "地歴公民1科目選択時は理科発展2科目",
+  "nijiBreakdown": "英200・面接200・国/数/理から1科目200",
+  "nijiNote": "面接あり（配点200）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 926,
+    "avg": 982.0
+   },
+   {
+    "year": 2025,
+    "min": 951,
+    "avg": 989.0
+   }
+  ],
+  "suitedFor": [
+   "歯科衛生士・口腔保健を学びたい人",
+   "面接で志望を語れる人",
+   "得意な1科目を選んで戦う人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=040"
+  ]
+ },
+ {
+  "id": "hiroshima-oral-eng",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "歯学部 口腔健康科学科 口腔工学専攻",
+  "facultyShort": "口腔工学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "専攻",
+  "quota": 12,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 47.5,
+  "kyoteRate": 59,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1500,
+  "kyoteMax": 1000,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(物化生から2) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "共テ比率が高い（約67%）",
+  "nijiBreakdown": "数200・理100(1科目)・英200・面接（段階評価）",
+  "nijiNote": "面接あり（配点なし）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 804,
+    "avg": 858.6
+   },
+   {
+    "year": 2025,
+    "min": 785,
+    "avg": 823.4
+   }
+  ],
+  "suitedFor": [
+   "歯科技工・医療工学に関心ある人",
+   "共テで得点を稼げる人",
+   "面接に対応できる人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "面接で「受入不可」と評価された場合は総合点にかかわらず不合格（パスナビ）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=040"
+  ]
+ },
+ {
+  "id": "hiroshima-pharm-sci",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "薬学部 薬科学科",
+  "facultyShort": "薬学部薬科学科",
+  "category": "薬",
+  "isMedical": false,
+  "quotaLabel": "学科",
+  "quota": 17,
+  "quotaNote": "2027年度（Kei-Net）",
+  "hensachi": 55.0,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(化学必須＋物/生から1) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理400(化学必須＋物/生から1)・英400",
+  "nijiNote": "2次化学の足切りあり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1320,
+    "avg": 1459.1
+   },
+   {
+    "year": 2025,
+    "min": 1419,
+    "avg": 1499.0
+   }
+  ],
+  "suitedFor": [
+   "創薬・薬の研究者を目指す人",
+   "化学が得意な人",
+   "英数理を均等に仕上げた人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "2次化学が学科受験者平均点の60%未満の場合は不合格（パスナビ・薬学部の記載）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=045"
+  ]
+ },
+ {
+  "id": "hiroshima-ias-bun",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "総合科学部 総合科学科（文科系）",
+  "facultyShort": "総合科学（文系型）",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学科・型別",
+  "quota": 42,
+  "quotaNote": "Kei-Net掲載の募集人員（文科系・理科系共通の見出し値。内訳は要項で確認）",
+  "hensachi": 55.0,
+  "kyoteRate": 69,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理100(基礎2or発展2) 英200(R100・L100) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "文科系①②・理科系から選択",
+  "nijiBreakdown": "英600・小論文600",
+  "nijiNote": "2次は英語と小論文",
+  "hasInterview": false,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1512,
+    "avg": 1601.5
+   },
+   {
+    "year": 2025,
+    "min": 1525,
+    "avg": 1599.3
+   }
+  ],
+  "suitedFor": [
+   "小論文で力を発揮できる人",
+   "英語が得意な人",
+   "文理横断で幅広く学びたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=005"
+  ]
+ },
+ {
+  "id": "hiroshima-ias-ri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "総合科学部 総合科学科（理科系）",
+  "facultyShort": "総合科学（理系型）",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科・型別",
+  "quota": 42,
+  "quotaNote": "Kei-Net掲載の募集人員（文科系・理科系共通の見出し値。内訳は要項で確認）",
+  "hensachi": 52.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "",
+  "nijiBreakdown": "数400・理800(2科目)",
+  "nijiNote": "2次に英語なし。理科の比重が大きい",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1338,
+    "avg": 1474.8
+   },
+   {
+    "year": 2025,
+    "min": 1208,
+    "avg": 1389.4
+   }
+  ],
+  "suitedFor": [
+   "理科2科目が得点源の人",
+   "2次で英語を使いたくない人",
+   "文理横断で幅広く学びたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=005"
+  ]
+ },
+ {
+  "id": "hiroshima-ias-ic-bun",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "総合科学部 国際共創学科（文科系）",
+  "facultyShort": "国際共創（文系型）",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "学科・型別",
+  "quota": 10,
+  "quotaNote": "Kei-Net掲載の募集人員（文科系・理科系共通の見出し値。内訳は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数100(IA・ⅡBC) 理100(基礎2or発展2) 英300(R150・L150) 情報100 地歴公民200(2科目)",
+  "kyoteNote": "英語の比重が大きい",
+  "nijiBreakdown": "英800・国400",
+  "nijiNote": "英語重視。国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1562,
+    "avg": 1659.0
+   },
+   {
+    "year": 2025,
+    "min": 1537,
+    "avg": 1623.1
+   }
+  ],
+  "suitedFor": [
+   "英語が最大の武器の人",
+   "国際的な課題に関心がある人",
+   "数学の2次を避けたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=005"
+  ]
+ },
+ {
+  "id": "hiroshima-ias-ic-ri",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "総合科学部 国際共創学科（理科系）",
+  "facultyShort": "国際共創（理系型）",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "学科・型別",
+  "quota": 10,
+  "quotaNote": "Kei-Net掲載の募集人員（文科系・理科系共通の見出し値。内訳は要項で確認）",
+  "hensachi": 55.0,
+  "kyoteRate": 70,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国100 数200(IA・ⅡBC) 理200(2科目) 英300(R150・L150) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "英語の比重が大きい",
+  "nijiBreakdown": "英600・数600",
+  "nijiNote": "2次は英語・数学",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1350,
+    "avg": 1440.7
+   },
+   {
+    "year": 2025,
+    "min": 1291,
+    "avg": 1378.9
+   }
+  ],
+  "suitedFor": [
+   "英語と数学が得点源の人",
+   "国際的な課題に関心がある人",
+   "2次で理科を使いたくない人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=005"
+  ]
+ },
+ {
+  "id": "hiroshima-info-b",
+  "univ": "広島大学",
+  "univShort": "広島大",
+  "faculty": "情報科学部 情報科学科（B型）",
+  "facultyShort": "情報科学部（B型）",
+  "category": "情報",
+  "isMedical": false,
+  "quotaLabel": "学科・型別",
+  "quota": null,
+  "quotaNote": "Kei-Net表記「推57」。A型・B型の内訳は要項で確認",
+  "hensachi": 52.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "国200 数200(IA・ⅡBC) 理200(2科目) 英200(R100・L100) 情報100 地歴公民100(1科目)",
+  "kyoteNote": "理科2科目型",
+  "nijiBreakdown": "数800・英400",
+  "nijiNote": "数学の比重が非常に大きい（数Ⅲ含む）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1292,
+    "avg": 1402.2
+   },
+   {
+    "year": 2025,
+    "min": 1242,
+    "avg": 1374.1
+   }
+  ],
+  "suitedFor": [
+   "数学が最大の得点源の人",
+   "理科2科目で共テを受ける人",
+   "情報科学を専門的に学びたい人"
+  ],
+  "footnotes": [
+   "2段階選抜なし（Kei-Net）",
+   "合否はA型・B型の区別なく総合点で判定（Kei-Net）。A型は別エントリ",
+   "配点はKei-Net・パスナビ掲載の2027年度値（大学要項の表は未確認）",
+   "英語資格・検定試験のスコアを共テ英語の得点に換算して利用できる制度あり（要項で要確認）",
+   "合否成績はKei-Net掲載値（総合点）",
+   "倍率は2026年度 受験者÷合格者（Kei-Net）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1360/general/border_rate",
+   "https://search.keinet.ne.jp/1360/general/exam_subject",
+   "https://search.keinet.ne.jp/1360/general/exam_result",
+   "https://passnavi.obunsha.co.jp/univ/0720/subject/?facultyID=060"
+  ]
+ }
+]

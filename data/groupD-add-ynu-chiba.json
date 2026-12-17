@@ -1,0 +1,3449 @@
+[
+ {
+  "id": "ynu-econ-dsep",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "経済学部 経済学科（DSEP）",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "DSEP 前期",
+  "quota": 10,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度（一般/DSEP/LBEEPから1つ選んで出願）",
+  "hensachi": 62.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 6.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理・地公から3科目300 情報100",
+  "kyoteNote": "理2・地公2から3科目（各100）",
+  "nijiBreakdown": "英語400・数学400",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1121.2,
+    "avg": 1212.77
+   },
+   {
+    "year": 2025,
+    "min": 1135.8,
+    "avg": 1197.44
+   }
+  ],
+  "suitedFor": [
+   "2次の英語と数学が同配点で得意な人",
+   "データ分析・英語で経済を学びたい人",
+   "少人数プログラムを志向する人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "合格最低点・平均点は経済一般・DSEP・LBEEPの合算区分の値（プログラム別ではない）",
+   "募集人員が少なく倍率の年変動が大きい"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/keizai/index.html"
+  ]
+ },
+ {
+  "id": "ynu-econ-lbeep",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "経済学部 経済学科（LBEEP）",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "LBEEP 前期",
+  "quota": 10,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度（一般/DSEP/LBEEPから1つ選んで出願）",
+  "hensachi": 62.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 4.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1800,
+  "kyoteMax": 1000,
+  "nijiMax": 800,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理・地公から3科目300 情報100",
+  "kyoteNote": "理2・地公2から3科目（各100）",
+  "nijiBreakdown": "英語400・数学400",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1121.2,
+    "avg": 1212.77
+   },
+   {
+    "year": 2025,
+    "min": 1135.8,
+    "avg": 1197.44
+   }
+  ],
+  "suitedFor": [
+   "2次の英語と数学が同配点で得意な人",
+   "英語で経済学を学びたい人",
+   "少人数プログラムを志向する人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "合格最低点・平均点は経済一般・DSEP・LBEEPの合算区分の値（プログラム別ではない）",
+   "募集人員が少なく倍率の年変動が大きい"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/keizai/index.html"
+  ]
+ },
+ {
+  "id": "ynu-business-dsep",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "経営学部 経営学科（DSEP）",
+  "facultyShort": "経営学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "DSEP 前期",
+  "quota": 10,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度（一般/DSEPから1つ選んで出願）",
+  "hensachi": 65.0,
+  "kyoteRate": 79,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 5.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1350,
+  "kyoteMax": 900,
+  "nijiMax": 450,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理100 地公100 情報100",
+  "kyoteNote": "理は基礎2科目または専門1科目",
+  "nijiBreakdown": "数学450（必須）",
+  "nijiNote": "経営一般と異なり2次は数学指定。自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 860.0,
+    "avg": 984.28
+   },
+   {
+    "year": 2025,
+    "min": 859.7,
+    "avg": 1010.5
+   }
+  ],
+  "suitedFor": [
+   "2次数学1科目で勝負したい人",
+   "データサイエンスで経営を学びたい人",
+   "共テ6教科で安定して取れる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "合格最低点・平均点は経営一般・DSEPの合算区分の値"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/keiei/index.html"
+  ]
+ },
+ {
+  "id": "ynu-edu-lcs",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 言語・文化・社会系教育コース",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "言語・文化・社会系教育コース 前期",
+  "quota": 32,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "小論文200・面接200",
+  "nijiNote": "小論文（英文出題を含むことあり）・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 861.2,
+    "avg": 1005.98
+   },
+   {
+    "year": 2025,
+    "min": 999.2,
+    "avg": 1052.36
+   }
+  ],
+  "suitedFor": [
+   "国語・社会・英語の教員を目指す人",
+   "小論文で考えを論理的に書ける人",
+   "面接で教職への意欲を語れる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-nls",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 自然・生活系教育コース",
+  "facultyShort": "教育学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "自然・生活系教育コース 前期",
+  "quota": 29,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "小論文200・面接200",
+  "nijiNote": "小論文（英文出題を含むことあり）・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 754.0,
+    "avg": 972.97
+   },
+   {
+    "year": 2025,
+    "min": 940.6,
+    "avg": 1009.03
+   }
+  ],
+  "suitedFor": [
+   "数学・理科・技術・家庭の教員志望",
+   "共テで理系科目を安定させたい人",
+   "小論文・面接の対策ができる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-music",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 芸術・身体・発達支援系教育コース 音楽専門領域",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "音楽専門領域 前期",
+  "quota": 7,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 62,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "実技200・面接200",
+  "nijiNote": "実技・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 785.6,
+    "avg": 947.06
+   },
+   {
+    "year": 2025,
+    "min": 880.0,
+    "avg": 968.69
+   }
+  ],
+  "suitedFor": [
+   "音楽の実技に自信がある人",
+   "音楽科教員を目指す人",
+   "共テ6割台から挑戦したい人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-art",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 芸術・身体・発達支援系教育コース 美術専門領域",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "美術専門領域 前期",
+  "quota": 5,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "実技200・面接200",
+  "nijiNote": "実技・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 919.6,
+    "avg": 994.73
+   },
+   {
+    "year": 2025,
+    "min": 972.2,
+    "avg": 1020.5
+   }
+  ],
+  "suitedFor": [
+   "美術の実技に自信がある人",
+   "美術科教員を目指す人",
+   "少人数の募集でも挑戦できる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-pe",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 芸術・身体・発達支援系教育コース 保健体育専門領域",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "保健体育専門領域 前期",
+  "quota": 7,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "実技200・面接200",
+  "nijiNote": "実技・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 841.0,
+    "avg": 980.08
+   },
+   {
+    "year": 2025,
+    "min": 949.4,
+    "avg": 993.28
+   }
+  ],
+  "suitedFor": [
+   "運動の実技に自信がある人",
+   "保健体育科教員を目指す人",
+   "共テと実技を両立できる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-psy",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 芸術・身体・発達支援系教育コース 心理学専門領域",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "心理学専門領域 前期",
+  "quota": 8,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "小論文200・面接200",
+  "nijiNote": "小論文（英文出題を含むことあり）・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 931.6,
+    "avg": 995.46
+   },
+   {
+    "year": 2025,
+    "min": 859.4,
+    "avg": 942.75
+   }
+  ],
+  "suitedFor": [
+   "教育心理学に関心がある人",
+   "小論文で考えを書ける人",
+   "少人数で高倍率でも挑める人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視",
+   "2025年度は心理学・特別支援教育の最低点が同値（合算公表の可能性あり）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-edu-sne",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "教育学部 学校教員養成課程 芸術・身体・発達支援系教育コース 特別支援教育専門領域",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "特別支援教育専門領域 前期",
+  "quota": 12,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 69,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 1000,
+  "nijiMax": 400,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 地公・理から3科目300（各100） 情報100",
+  "kyoteNote": "地公・理から3科目（各100）を選択",
+  "nijiBreakdown": "小論文200・面接200",
+  "nijiNote": "小論文（英文出題を含むことあり）・面接（調査書・自己推薦書の評価含む）",
+  "hasInterview": true,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 841.0,
+    "avg": 947.98
+   },
+   {
+    "year": 2025,
+    "min": 859.4,
+    "avg": 951.1
+   }
+  ],
+  "suitedFor": [
+   "特別支援教育の教員志望の人",
+   "小論文・面接で意欲を示せる人",
+   "共テで幅広く得点できる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文・面接・実技のため河合塾のボーダー偏差値は設定なし（共テ得点率のみ）",
+   "2次比率は約29%で共テ重視",
+   "2025年度は心理学・特別支援教育の最低点が同値（合算公表の可能性あり）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/kyouiku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-urban-social",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "都市科学部 都市社会共生学科",
+  "facultyShort": "都市科学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "都市社会共生学科 前期",
+  "quota": 30,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": null,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1400,
+  "kyoteMax": 900,
+  "nijiMax": 500,
+  "kyoteBreakdown": "英200（R100/L100） 数200 国200 地公・理・情報から3科目300（各100）",
+  "kyoteNote": "地理・日本史・世界史の組合せ不可。英語のR/L比はマナビジョン表記",
+  "nijiBreakdown": "小論文500（小論文・総合問題）",
+  "nijiNote": "2次は小論文のみ。自己推薦書の提出あり",
+  "hasInterview": false,
+  "hasEssay": true,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1005.0,
+    "avg": 1063.79
+   },
+   {
+    "year": 2025,
+    "min": 1040.0,
+    "avg": 1087.11
+   }
+  ],
+  "suitedFor": [
+   "小論文で論理的に書ける人",
+   "都市・社会課題に関心がある人",
+   "共テ英数国で得点できる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次が小論文のため河合塾のボーダー偏差値は設定なし",
+   "大学要項PDFの共テ配点表は抽出が不鮮明（Kei-Net・マナビジョンの900点で記載）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/toshikagaku/index.html"
+  ]
+ },
+ {
+  "id": "ynu-civil",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "都市科学部 都市基盤学科",
+  "facultyShort": "都市科学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "都市基盤学科 前期",
+  "quota": 18,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（2科目） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1445.4,
+    "avg": 1512.96
+   },
+   {
+    "year": 2025,
+    "min": 1512.4,
+    "avg": 1584.35
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・物理化学で稼げる人",
+   "インフラ・防災に関心がある人",
+   "2次比率が高い入試が得意な人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/toshikagaku/index.html"
+  ]
+ },
+ {
+  "id": "ynu-envrisk",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "都市科学部 環境リスク共生学科",
+  "facultyShort": "都市科学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "環境リスク共生学科 前期",
+  "quota": 33,
+  "quotaNote": "Kei-Net・マナビジョン 2027年度",
+  "hensachi": 55.0,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1450,
+  "nijiMax": 750,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理650（2科目） 地公100 情報100",
+  "kyoteNote": "共テ理科が650点と高配点（Kei-Net・マナビジョン掲載）",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）",
+  "nijiNote": "2次に理科なし。自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1414.3,
+    "avg": 1513.8
+   },
+   {
+    "year": 2025,
+    "min": 1438.9,
+    "avg": 1534.1
+   }
+  ],
+  "suitedFor": [
+   "共テ理科で高得点を取れる人",
+   "2次は英数2科目で勝負したい人",
+   "環境・リスク管理に関心がある人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "共テ1450（理科650）・2次750はKei-Net・マナビジョンの掲載値。大学要項PDFの抽出では共テ配点計1000とも読め、整合しないため要項で要確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/toshikagaku/index.html",
+   "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf"
+  ]
+ },
+ {
+  "id": "ynu-material",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 機械・材料・海洋系学科（材料工学EP）",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "材料工学教育プログラム 前期",
+  "quota": 18,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 55.0,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1380.8,
+    "avg": 1451.85
+   },
+   {
+    "year": 2025,
+    "min": 1446.0,
+    "avg": 1500.32
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・物理化学で稼げる人",
+   "材料・金属などものづくり志向",
+   "共テ7割台から狙いたい人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "ynu-ocean",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 機械・材料・海洋系学科（海洋空間のシステムデザインEP）",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "海洋空間のシステムデザイン教育プログラム 前期",
+  "quota": 17,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1365.8,
+    "avg": 1436.46
+   },
+   {
+    "year": 2025,
+    "min": 1477.4,
+    "avg": 1549.13
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・物理で勝負したい人",
+   "船舶・海洋工学に関心がある人",
+   "2次比率が高い入試が得意な人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "ynu-chem-bio",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 化学・生命系学科",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "化学・生命系学科 前期",
+  "quota": 86,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化・生から2） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1371.6,
+    "avg": 1469.84
+   },
+   {
+    "year": 2025,
+    "min": 1456.2,
+    "avg": 1545.67
+   }
+  ],
+  "suitedFor": [
+   "化学・生命分野を学びたい人",
+   "2次の数学・理科で稼げる人",
+   "募集人員が多い学科を狙う人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "共テ理科の選択範囲（物・化・生）はマナビジョン表記。2次理科は物理・化学（大学要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "ynu-math",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 数物・電子情報系学科（数理科学EP）",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "数理科学教育プログラム 前期",
+  "quota": 20,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1435.4,
+    "avg": 1518.22
+   },
+   {
+    "year": 2025,
+    "min": 1459.0,
+    "avg": 1529.58
+   }
+  ],
+  "suitedFor": [
+   "2次数学450点で勝負したい人",
+   "純粋数学・応用数学が好きな人",
+   "共テでも8割近く取れる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "ynu-phys-eng",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 数物・電子情報系学科（物理工学EP）",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物理工学教育プログラム 前期",
+  "quota": 60,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1441.6,
+    "avg": 1507.74
+   },
+   {
+    "year": 2025,
+    "min": 1440.2,
+    "avg": 1524.92
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・物理で稼げる人",
+   "物理を工学に応用したい人",
+   "2次比率が高い入試が得意な人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "ynu-ecs",
+  "univ": "横浜国立大学",
+  "univShort": "横国大",
+  "faculty": "理工学部 数物・電子情報系学科（電子情報システムEP）",
+  "facultyShort": "理工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "電子情報システム教育プログラム 前期",
+  "quota": 60,
+  "quotaNote": "マナビジョン 2027年度",
+  "hensachi": 57.5,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 2200,
+  "kyoteMax": 1000,
+  "nijiMax": 1200,
+  "kyoteBreakdown": "英200（R160/L40） 数200 国200 理200（物・化） 地公100 情報100",
+  "kyoteNote": "",
+  "nijiBreakdown": "英語300・数学450（Ⅰ〜Ⅲ・A〜C）・理科450（物理・化学）",
+  "nijiNote": "自己推薦書の提出あり（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 1438.8,
+    "avg": 1513.76
+   },
+   {
+    "year": 2025,
+    "min": 1486.8,
+    "avg": 1565.57
+   }
+  ],
+  "suitedFor": [
+   "電気・電子・通信に関心がある人",
+   "2次の数学・物理で勝負したい人",
+   "共テ7割後半を取れる人"
+  ],
+  "footnotes": [
+   "一般選抜では2段階選抜（足切り）を実施しない（2027年度選抜要項）",
+   "合格最低点・平均点・倍率は河合塾Kei-Net掲載の大学公表データ（倍率＝受験者÷合格者）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1170/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1170",
+   "https://search.keinet.ne.jp/1170/general/exam_result",
+   "https://manabi.benesse.ne.jp/daigaku/school/1190/nyushi/rikou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-lit-behav",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "文学部 人文学科 行動科学コース",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "行動科学コース 前期",
+  "quota": 49,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1025,
+  "kyoteMax": 475,
+  "nijiMax": 550,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "文型（地公2・理1）/理型（理2・地公1）を選択可（Kei-Net）",
+  "nijiBreakdown": "国語200・数学150・英語200",
+  "nijiNote": "2次数学あり（数Ⅰ・Ⅱ・A・B・C、範囲限定）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 644,
+    "avg": 682
+   },
+   {
+    "year": 2025,
+    "min": 616,
+    "avg": 664
+   }
+  ],
+  "suitedFor": [
+   "2次の国数英3教科が得意な人",
+   "心理学・社会学に関心がある人",
+   "理型の共テ科目でも受験したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2段階選抜の予告なし（令和8年度募集要項で予告は法政経・医学科のみ）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/bun/index.html"
+  ]
+ },
+ {
+  "id": "chiba-lit-hist",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "文学部 人文学科 歴史学コース",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "歴史学コース 前期",
+  "quota": 23,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 4.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1075,
+  "kyoteMax": 475,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公100（2科目） 理50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "国語200・英語200・地歴200（日本史・世界史から1）",
+  "nijiNote": "2次に数学なし・地歴あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 731,
+    "avg": 763
+   },
+   {
+    "year": 2025,
+    "min": 733,
+    "avg": 759
+   }
+  ],
+  "suitedFor": [
+   "日本史・世界史の論述が得意な人",
+   "2次に数学を使いたくない人",
+   "歴史を深く研究したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2段階選抜の予告なし（令和8年度募集要項で予告は法政経・医学科のみ）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/bun/index.html"
+  ]
+ },
+ {
+  "id": "chiba-lit-jeu",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "文学部 人文学科 日本・ユーラシア文化コース",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "日本・ユーラシア文化コース 前期",
+  "quota": 28,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 4.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公100（2科目） 理50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "国語300・英語300・地歴300（日本史・世界史から1）",
+  "nijiNote": "2次に数学なし。英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 900,
+    "avg": 956
+   },
+   {
+    "year": 2025,
+    "min": 867,
+    "avg": 906
+   }
+  ],
+  "suitedFor": [
+   "国語・地歴の記述が得意な人",
+   "日本やユーラシアの文化を学びたい人",
+   "2次比率の高い入試で逆転したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2段階選抜の予告なし（令和8年度募集要項で予告は法政経・医学科のみ）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/bun/index.html"
+  ]
+ },
+ {
+  "id": "chiba-lit-intl",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "文学部 人文学科 国際言語文化学コース",
+  "facultyShort": "文学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "国際言語文化学コース 前期",
+  "quota": 25,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1025,
+  "kyoteMax": 475,
+  "nijiMax": 550,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公100（2科目） 理50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "国語200・英語200・地歴150（日本史・世界史から1）",
+  "nijiNote": "2次に数学なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 677,
+    "avg": 712
+   },
+   {
+    "year": 2025,
+    "min": 686,
+    "avg": 729
+   }
+  ],
+  "suitedFor": [
+   "英語・国語の記述が得意な人",
+   "言語学・外国文化に関心がある人",
+   "2次に数学を使いたくない人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2段階選抜の予告なし（令和8年度募集要項で予告は法政経・医学科のみ）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/bun/index.html"
+  ]
+ },
+ {
+  "id": "chiba-intl",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "国際教養学部 国際教養学科",
+  "facultyShort": "国際教養学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "国際教養学科 前期",
+  "quota": 83,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "文型/理型の2パターンあり（Kei-Net）",
+  "nijiBreakdown": "英語300・国語または理科300・地歴または数学300",
+  "nijiNote": "英語必須＋2教科選択（マナビジョン表記）。英語資格による加点・満点換算制度あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 861,
+    "avg": 923
+   },
+   {
+    "year": 2025,
+    "min": 866,
+    "avg": 946
+   }
+  ],
+  "suitedFor": [
+   "英語の記述で高得点を狙える人",
+   "文理の得意科目を選んで受けたい人",
+   "国際的・学際的に学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次の選択方法はマナビジョンの注記による（Kei-Netは英資換算を含む表記で読み方が異なるため要項で確認）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kokusaikyouyou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-edu-elem",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 小学校コース",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "小学校コース 前期",
+  "quota": 100,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 52.5,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語200・数学300・国語300・面接200",
+  "nijiNote": "面接あり（配点200）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 747,
+    "avg": 815
+   },
+   {
+    "year": 2025,
+    "min": 714,
+    "avg": 778
+   }
+  ],
+  "suitedFor": [
+   "2次の国数英をバランス良く解ける人",
+   "小学校教員を目指す人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-jjpn",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 中学校コース 国語科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "国語科教育分野 前期",
+  "quota": 6,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "国語300・数学150・英語250・専門適性検査300",
+  "nijiNote": "専門適性検査（集団討論）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [],
+  "suitedFor": [
+   "国語の記述が得意な人",
+   "中学国語の教員を目指す人",
+   "集団討論に対応できる人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-jsoc",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 中学校コース 社会科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "社会科教育分野 前期",
+  "quota": 5,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 76,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国50 数50 英50（R40/L10） 地公200（2科目） 理100 情報25",
+  "kyoteNote": "地歴公民2科目重視型",
+  "nijiBreakdown": "国語300・数学200・英語200・専門適性検査300",
+  "nijiNote": "専門適性検査（集団討論）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [],
+  "suitedFor": [
+   "共テ地歴公民で高得点の人",
+   "中学社会の教員を目指す人",
+   "集団討論に対応できる人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-jmath",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 中学校コース 数学科教育分野",
+  "facultyShort": "教育学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "数学科教育分野 前期",
+  "quota": 8,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "理型：理2科目・地公1科目",
+  "nijiBreakdown": "数学500・理科100（1科目）・英語150・専門適性検査250",
+  "nijiNote": "専門適性検査（グループ討論）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "2次数学500点で勝負したい人",
+   "中学数学の教員を目指す人",
+   "討論で考えを説明できる人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-jsci",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 中学校コース 理科教育分野",
+  "facultyShort": "教育学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "理科教育分野 前期",
+  "quota": 8,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 70,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "理型：理2科目・地公1科目",
+  "nijiBreakdown": "数学200・理科400（2科目）・英語200・専門適性検査200",
+  "nijiNote": "専門適性検査（記述・集団討論）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "2次理科2科目で稼げる人",
+   "中学理科の教員を目指す人",
+   "記述・討論に対応できる人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-jtech",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 中学校コース 技術科教育分野",
+  "facultyShort": "教育学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "技術科教育分野 前期",
+  "quota": 5,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 50.0,
+  "kyoteRate": 59,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "理型：理2科目・地公1科目",
+  "nijiBreakdown": "数学200・理科150（1科目）・英語150・専門適性検査500",
+  "nijiNote": "専門適性検査（技術分野の課題）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [],
+  "suitedFor": [
+   "ものづくりの課題が得意な人",
+   "技術科教員を目指す人",
+   "共テ6割前後から挑戦したい人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-music",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 小中専門教科コース 音楽科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "音楽科教育分野 前期",
+  "quota": 9,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 45.0,
+  "kyoteRate": 60,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語150・国語または数学150・実技500・専門適性検査200",
+  "nijiNote": "実技（声楽・ピアノ・聴音等）・専門適性検査",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [],
+  "suitedFor": [
+   "音楽の実技に自信がある人",
+   "音楽科教員を目指す人",
+   "実技重視の配点が合う人"
+  ],
+  "footnotes": [
+   "倍率はKei-Net掲載の大学公表データ（受験者÷合格者）",
+   "合格者10名未満のため合格最低点・平均点は非公表（Kei-Net）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "none",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-art",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 小中専門教科コース 図画工作・美術科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "図画工作・美術科教育分野 前期",
+  "quota": 10,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 47.5,
+  "kyoteRate": 59,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語200・国語または数学200・実技300・専門適性検査300",
+  "nijiNote": "実技（静物デッサン）・専門適性検査",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 867,
+    "avg": 950
+   },
+   {
+    "year": 2025,
+    "min": 772,
+    "avg": 854
+   }
+  ],
+  "suitedFor": [
+   "デッサンなど実技が得意な人",
+   "図工・美術の教員を目指す人",
+   "共テ6割前後から挑戦したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-pe",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 小中専門教科コース 保健体育科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "保健体育科教育分野 前期",
+  "quota": 18,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 47.5,
+  "kyoteRate": 63,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語200・国語または数学200・実技300・専門適性検査300",
+  "nijiNote": "実技（基礎的運動技能）・専門適性検査。運動歴調書（配点なし）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 787,
+    "avg": 870
+   },
+   {
+    "year": 2025,
+    "min": 786,
+    "avg": 862
+   }
+  ],
+  "suitedFor": [
+   "運動の実技に自信がある人",
+   "保健体育の教員を目指す人",
+   "実技と学科を両立できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-home",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 小中専門教科コース 家庭科教育分野",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "家庭科教育分野 前期",
+  "quota": 10,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 50.0,
+  "kyoteRate": 60,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "国語300・数学200・英語250・専門適性検査250",
+  "nijiNote": "専門適性検査（集団討論を含むグループ活動）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 736,
+    "avg": 801
+   },
+   {
+    "year": 2025,
+    "min": 692,
+    "avg": 758
+   }
+  ],
+  "suitedFor": [
+   "2次国語で稼げる人",
+   "家庭科教員を目指す人",
+   "グループ活動に対応できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-eng",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 英語教育コース",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "英語教育コース 前期",
+  "quota": 25,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 67,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語300・国語または数学300・ライティング200・専門適性検査200",
+  "nijiNote": "ライティング・専門適性検査（英語によるグループ活動）。英語資格加点（最大30点）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 938,
+    "avg": 1002
+   },
+   {
+    "year": 2025,
+    "min": 877,
+    "avg": 947
+   }
+  ],
+  "suitedFor": [
+   "英語の記述・ライティングが得意な人",
+   "英語教員を目指す人",
+   "英語で話し合いができる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-sne",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 特別支援教育コース",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "特別支援教育コース 前期",
+  "quota": 17,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 52.5,
+  "kyoteRate": 62,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語200・数学300・国語300・面接200",
+  "nijiNote": "面接あり（配点200）",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 625,
+    "avg": 725
+   },
+   {
+    "year": 2025,
+    "min": 704,
+    "avg": 766
+   }
+  ],
+  "suitedFor": [
+   "特別支援教育に関心がある人",
+   "2次国数英で得点できる人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-early",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 乳幼児教育コース",
+  "facultyShort": "教育学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "乳幼児教育コース 前期",
+  "quota": 15,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 52.5,
+  "kyoteRate": 68,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "地公・理から3科目選択（各50）",
+  "nijiBreakdown": "英語200・数学300・国語300・専門適性検査200",
+  "nijiNote": "専門適性検査あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 793,
+    "avg": 864
+   },
+   {
+    "year": 2025,
+    "min": 784,
+    "avg": 862
+   }
+  ],
+  "suitedFor": [
+   "幼稚園・保育の教員を目指す人",
+   "2次国数英で得点できる人",
+   "適性検査に向けて準備できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "「専門適性検査」の配点はKei-Netでは『その他』、マナビジョンでは『調査書』と表記。大学要項では専門適性検査（2026年度要項）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-edu-yogo",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "教育学部 養護教諭コース",
+  "facultyShort": "教育学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "養護教諭コース 前期",
+  "quota": 20,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 52.5,
+  "kyoteRate": 65,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "理型：理2科目・地公1科目",
+  "nijiBreakdown": "英語300・理科300（物・化・生から1）・保健300・面接100",
+  "nijiNote": "保健（保健体育）の筆記・集団面接あり。2次に数学・国語なし",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 826,
+    "avg": 909
+   },
+   {
+    "year": 2025,
+    "min": 722,
+    "avg": 800
+   }
+  ],
+  "suitedFor": [
+   "養護教諭（保健室の先生）志望",
+   "理科1科目と保健で勝負したい人",
+   "面接で意欲を伝えられる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "2次比率が約68%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kyouiku/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ },
+ {
+  "id": "chiba-sci-math",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "理学部 数学・情報数理学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "数学・情報数理学科 前期",
+  "quota": 29,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 75,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 6.0,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学600・英語150・理科150（物・化・生・地から1）",
+  "nijiNote": "2次数学600点の数学重視。英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 806,
+    "avg": 861
+   },
+   {
+    "year": 2025,
+    "min": 776,
+    "avg": 856
+   }
+  ],
+  "suitedFor": [
+   "2次数学600点で勝負したい人",
+   "数学・情報数理を学びたい人",
+   "数学の記述力に自信がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/ri/index.html"
+  ]
+ },
+ {
+  "id": "chiba-sci-phys",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "理学部 物理学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物理学科 前期",
+  "quota": 23,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 6.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理必須＋化・生から1） 地公50 情報25",
+  "kyoteNote": "共テ物理必須",
+  "nijiBreakdown": "数学300・英語200・理科400（物理300・化学100）",
+  "nijiNote": "英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 831,
+    "avg": 879
+   },
+   {
+    "year": 2025,
+    "min": 769,
+    "avg": 814
+   }
+  ],
+  "suitedFor": [
+   "2次の物理で高得点を狙える人",
+   "物理学を深く学びたい人",
+   "数学・物理の記述が得意な人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/ri/index.html"
+  ]
+ },
+ {
+  "id": "chiba-sci-chem",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "理学部 化学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "化学科 前期",
+  "quota": 31,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 5.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（化学必須＋物・生・地から1） 地公50 情報25",
+  "kyoteNote": "共テ化学必須",
+  "nijiBreakdown": "数学250・英語200・理科450（化学300必須＋物・生・地から1 150）",
+  "nijiNote": "英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 886,
+    "avg": 942
+   },
+   {
+    "year": 2025,
+    "min": 764,
+    "avg": 834
+   }
+  ],
+  "suitedFor": [
+   "2次の化学で高得点を狙える人",
+   "化学を深く学びたい人",
+   "理科2科目を仕上げられる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/ri/index.html"
+  ]
+ },
+ {
+  "id": "chiba-sci-bio",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "理学部 生物学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "生物学科 前期",
+  "quota": 29,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学150・英語200・理科550（生物350必須＋物・化から1 200）",
+  "nijiNote": "英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 813,
+    "avg": 906
+   },
+   {
+    "year": 2025,
+    "min": 781,
+    "avg": 835
+   }
+  ],
+  "suitedFor": [
+   "2次の生物で稼げる人",
+   "数学の比重が低い方がよい人",
+   "生命科学を学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/ri/index.html"
+  ]
+ },
+ {
+  "id": "chiba-sci-earth",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "理学部 地球科学科",
+  "facultyShort": "理学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "地球科学科 前期",
+  "quota": 30,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学250・英語250・理科400（物・化・生・地から1）",
+  "nijiNote": "英語資格による加点（最大10点）あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 774,
+    "avg": 838
+   },
+   {
+    "year": 2025,
+    "min": 694,
+    "avg": 755
+   }
+  ],
+  "suitedFor": [
+   "2次理科1科目で稼げる人",
+   "地学・地球科学に関心がある人",
+   "数英理をバランス良く解ける人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/ri/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-arch",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 建築学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "建築学コース 前期",
+  "quota": 50,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 6.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理200・化学100）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 829,
+    "avg": 873
+   },
+   {
+    "year": 2025,
+    "min": 714,
+    "avg": 780
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・物理で稼げる人",
+   "建築・デザインに関心がある人",
+   "高倍率でも挑める人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大10点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-urban",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 都市工学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "都市工学コース 前期",
+  "quota": 30,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 4.1,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理・化学）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 806,
+    "avg": 869
+   },
+   {
+    "year": 2025,
+    "min": 698,
+    "avg": 765
+   }
+  ],
+  "suitedFor": [
+   "2次の数学・理科で稼げる人",
+   "まちづくり・インフラに関心",
+   "英語資格を加点に使いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大30点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認",
+   "2次理科（物理・化学）の配点内訳は未確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-design",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 デザインコース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "デザインコース 前期",
+  "quota": 44,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.8,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理・化学）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 813,
+    "avg": 882
+   },
+   {
+    "year": 2025,
+    "min": 699,
+    "avg": 768
+   }
+  ],
+  "suitedFor": [
+   "工業デザインに関心がある人",
+   "2次の数英理で得点できる人",
+   "英語資格を加点に使いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大30点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認",
+   "2次理科（物理・化学）の配点内訳は未確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-mech",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 機械工学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "機械工学コース 前期",
+  "quota": 55,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 4.7,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理200・化学100）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 790,
+    "avg": 851
+   },
+   {
+    "year": 2025,
+    "min": 692,
+    "avg": 750
+   }
+  ],
+  "suitedFor": [
+   "2次の物理で稼げる人",
+   "機械・ロボットに関心がある人",
+   "数学・物理の記述が得意な人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大10点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-bme",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 医工学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "医工学コース 前期",
+  "quota": 30,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 73,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理200・化学100）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 786,
+    "avg": 829
+   },
+   {
+    "year": 2025,
+    "min": 650,
+    "avg": 735
+   }
+  ],
+  "suitedFor": [
+   "医療機器・医工学に関心がある人",
+   "2次の数学・物理で稼げる人",
+   "英語資格を加点に使いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大30点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-ee",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 電気電子工学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "電気電子工学コース 前期",
+  "quota": 56,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.9,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理200・化学100）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 761,
+    "avg": 825
+   },
+   {
+    "year": 2025,
+    "min": 673,
+    "avg": 733
+   }
+  ],
+  "suitedFor": [
+   "電気・電子回路に関心がある人",
+   "2次の物理で稼げる人",
+   "共テ7割台から狙いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大10点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-mat",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 物質科学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "物質科学コース 前期",
+  "quota": 70,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理・化学）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 769,
+    "avg": 825
+   },
+   {
+    "year": 2025,
+    "min": 669,
+    "avg": 707
+   }
+  ],
+  "suitedFor": [
+   "材料・物性に関心がある人",
+   "2次の数英理で得点できる人",
+   "募集人員の多いコースを狙う人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大30点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認",
+   "2次理科（物理・化学）の配点内訳は未確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-eng-chem",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "工学部 総合工学科 共生応用化学コース",
+  "facultyShort": "工学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "共生応用化学コース 前期",
+  "quota": 72,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.6,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（物理・化学） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物理100・化学200）",
+  "nijiNote": "英語資格による加点あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 802,
+    "avg": 863
+   },
+   {
+    "year": 2025,
+    "min": 649,
+    "avg": 710
+   }
+  ],
+  "suitedFor": [
+   "2次の化学で稼げる人",
+   "応用化学・環境化学に関心",
+   "英語資格を加点に使いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格による個別英語への加点（最大30点、マナビジョン表記）",
+   "2次比率が約65%と高い",
+   "共テ理科の科目指定はマナビジョン表記（物理・化学と読める）。要項で確認"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/kou/index.html"
+  ]
+ },
+ {
+  "id": "chiba-hort-hort",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "園芸学部 園芸学科",
+  "facultyShort": "園芸学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "園芸学科 前期",
+  "quota": 44,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 71,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 2.4,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物・化・生から1）",
+  "nijiNote": "英語資格による加点あり（最大30点、マナビジョン表記）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 705,
+    "avg": 772
+   },
+   {
+    "year": 2025,
+    "min": 640,
+    "avg": 698
+   }
+  ],
+  "suitedFor": [
+   "植物・園芸に関心がある人",
+   "2次の数英理で得点できる人",
+   "共テ7割前後から狙いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/engei/index.html"
+  ]
+ },
+ {
+  "id": "chiba-hort-abc",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "園芸学部 応用生命化学科",
+  "facultyShort": "園芸学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "応用生命化学科 前期",
+  "quota": 20,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 72,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 5.2,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物・化・生から1）",
+  "nijiNote": "英語資格による加点あり（最大30点、マナビジョン表記）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 789,
+    "avg": 844
+   },
+   {
+    "year": 2025,
+    "min": 698,
+    "avg": 758
+   }
+  ],
+  "suitedFor": [
+   "生化学・食品化学に関心がある人",
+   "2次の理科で稼げる人",
+   "高倍率でも挑める人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/engei/index.html"
+  ]
+ },
+ {
+  "id": "chiba-hort-land",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "園芸学部 緑地環境学科",
+  "facultyShort": "園芸学部",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "緑地環境学科 前期",
+  "quota": 46,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 52.5,
+  "kyoteRate": 69,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 3.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 理100（2科目） 地公50 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物・化・生から1）",
+  "nijiNote": "英語資格による加点あり（最大30点、マナビジョン表記）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 716,
+    "avg": 772
+   },
+   {
+    "year": 2025,
+    "min": 585,
+    "avg": 657
+   }
+  ],
+  "suitedFor": [
+   "造園・環境に関心がある人",
+   "2次の数英理で得点できる人",
+   "共テ7割弱から狙いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/engei/index.html"
+  ]
+ },
+ {
+  "id": "chiba-hort-econ",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "園芸学部 食料資源経済学科",
+  "facultyShort": "園芸学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "食料資源経済学科 前期",
+  "quota": 23,
+  "quotaNote": "マナビジョン・Kei-Net 2027年度（約）",
+  "hensachi": 55.0,
+  "kyoteRate": 69,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 5.3,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1375,
+  "kyoteMax": 475,
+  "nijiMax": 900,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公・理から3科目150（各50） 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学450・英語450",
+  "nijiNote": "英語資格による加点あり（最大30点、マナビジョン表記）",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 766,
+    "avg": 853
+   },
+   {
+    "year": 2025,
+    "min": 657,
+    "avg": 737
+   }
+  ],
+  "suitedFor": [
+   "2次は数英2科目で勝負したい人",
+   "農業・食料の経済に関心がある人",
+   "理科を2次で使いたくない人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "英語資格・検定試験による個別英語への加点制度あり（任意、詳細は要項）",
+   "2次比率が約65%と高い"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/engei/index.html"
+  ]
+ },
+ {
+  "id": "chiba-med-local",
+  "univ": "千葉大学",
+  "univShort": "千葉大",
+  "faculty": "医学部 医学科（千葉県地域枠）",
+  "facultyShort": "医学部",
+  "category": "医",
+  "isMedical": true,
+  "quotaLabel": "医学科 前期 千葉県地域枠",
+  "quota": 10,
+  "quotaNote": "マナビジョン 2027年度（一般枠82名とは別枠）",
+  "hensachi": 67.5,
+  "kyoteRate": 85,
+  "difficultyYear": "2027年度入試ボーダー（河合塾）",
+  "bairitsu": 1.5,
+  "bairitsuYear": "2026",
+  "bairitsuType": "実質",
+  "totalMax": 1475,
+  "kyoteMax": 475,
+  "nijiMax": 1000,
+  "kyoteBreakdown": "国100 数100 英100（R80/L20） 地公50 理100（2科目） 情報25",
+  "kyoteNote": "",
+  "nijiBreakdown": "数学300・英語300・理科300（物・化・生から2）・面接100",
+  "nijiNote": "面接100点。配点は一般枠と同一",
+  "hasInterview": true,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 893,
+    "avg": 982
+   },
+   {
+    "year": 2025,
+    "min": 929,
+    "avg": 988
+   }
+  ],
+  "suitedFor": [
+   "千葉県の地域医療に従事したい人",
+   "2次の数英理で高得点を狙える人",
+   "面接対策も丁寧に準備できる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点・倍率はKei-Net掲載の大学公表データ（倍率＝受験者÷合格者）",
+   "第1段階選抜: 予告倍率 約3倍（令和8年度募集要項、医学科）",
+   "地域枠の出願要件（卒業後の勤務条件等）は募集要項で確認",
+   "2次理科の科目指定は要項で要確認（既存の一般枠エントリと同じ扱い）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "unverified",
+   "results": "secondary",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1105/general/border_rate",
+   "https://search.keinet.ne.jp/general/exam_subject_sp/1105",
+   "https://search.keinet.ne.jp/general/exam_result/1105",
+   "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/i/index.html",
+   "https://www.chiba-u.jp/admissions/files/pdf/R8ippansenbatsubosyuyoko.pdf"
+  ]
+ }
+]

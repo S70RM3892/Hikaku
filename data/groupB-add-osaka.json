@@ -1,0 +1,2839 @@
+[
+ {
+  "id": "osaka-hus-a",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "人間科学部 人間科学科（Aパターン）",
+  "facultyShort": "人間科学A",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人間科学科（A・B合計）",
+  "quota": 115,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 84,
+  "bairitsu": 2.4,
+  "totalMax": 1230,
+  "kyoteMax": 630,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国100 数100 外100(L25) 情報30 地歴・公民200(2科目) 理100(1科目)",
+  "kyoteNote": "合計630点（共テ:2次≒1:1）",
+  "nijiBreakdown": "国200・数200・英200",
+  "nijiNote": "2次で国語・数学とも必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 891.56,
+    "avg": 937.04
+   },
+   {
+    "year": 2025,
+    "min": 850.9,
+    "avg": 899.6
+   }
+  ],
+  "suitedFor": [
+   "英・数・国の2次3教科型が得意な人",
+   "共テ8科目を高水準でそろえられる人",
+   "文理融合の学びに関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "合格最低点・平均点は人間科学科全体（A・Bパターン合算）の値",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）（募集人員115はA・B共通）",
+   "Aパターン：歴公から2科目（200点）＋理科1科目（100点）／Bパターン：歴公1科目（100点）＋理科2科目（200点）",
+   "理科を2科目受験した場合はBパターンで判定（ベネッセ掲載の要項記載）",
+   "2段階選抜あり（基準は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=010",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/ningenkagaku/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-hus-b",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "人間科学部 人間科学科（Bパターン）",
+  "facultyShort": "人間科学B",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "人間科学科（A・B合計）",
+  "quota": 115,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 84,
+  "bairitsu": 2.4,
+  "totalMax": 1230,
+  "kyoteMax": 630,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国100 数100 外100(L25) 情報30 地歴・公民100(1科目) 理200(2科目)",
+  "kyoteNote": "合計630点（共テ:2次≒1:1）",
+  "nijiBreakdown": "国200・数200・英200",
+  "nijiNote": "2次で国語・数学とも必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 891.56,
+    "avg": 937.04
+   },
+   {
+    "year": 2025,
+    "min": 850.9,
+    "avg": 899.6
+   }
+  ],
+  "suitedFor": [
+   "英・数・国の2次3教科型が得意な人",
+   "共テ理科2科目も得点源にできる人",
+   "文理融合の学びに関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "合格最低点・平均点は人間科学科全体（A・Bパターン合算）の値",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）（募集人員115はA・B共通）",
+   "Aパターン：歴公から2科目（200点）＋理科1科目（100点）／Bパターン：歴公1科目（100点）＋理科2科目（200点）",
+   "理科を2科目受験した場合はBパターンで判定（ベネッセ掲載の要項記載）",
+   "2段階選抜あり（基準は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=010",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/ningenkagaku/",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-chinese",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 中国語専攻",
+  "facultyShort": "外国語中国語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "中国語専攻",
+  "quota": 33,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.4,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 416.88,
+    "avg": 440.56
+   },
+   {
+    "year": 2025,
+    "min": 423,
+    "avg": 455.5
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "中国語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-korean",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 朝鮮語専攻",
+  "facultyShort": "外国語朝鮮語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "朝鮮語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.6,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 365.33,
+    "avg": 397.02
+   },
+   {
+    "year": 2025,
+    "min": 420.8,
+    "avg": 445.3
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "朝鮮語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-mongolian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 モンゴル語専攻",
+  "facultyShort": "外国語モンゴル語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "モンゴル語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 2.9,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 367.12,
+    "avg": 406.21
+   },
+   {
+    "year": 2025,
+    "min": 286,
+    "avg": 360
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "モンゴル語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-indonesian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 インドネシア語専攻",
+  "facultyShort": "外国語インドネシア語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "インドネシア語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.1,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 377.27,
+    "avg": 410.46
+   },
+   {
+    "year": 2025,
+    "min": 403.1,
+    "avg": 441.8
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "インドネシア語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-filipino",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 フィリピン語専攻",
+  "facultyShort": "外国語フィリピン語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "フィリピン語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 2.9,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 381.68,
+    "avg": 428.68
+   },
+   {
+    "year": 2025,
+    "min": 376.2,
+    "avg": 405.7
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "フィリピン語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-thai",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 タイ語専攻",
+  "facultyShort": "外国語タイ語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "タイ語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.6,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 392.61,
+    "avg": 430.32
+   },
+   {
+    "year": 2025,
+    "min": 389.3,
+    "avg": 429.6
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "タイ語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-vietnamese",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ベトナム語専攻",
+  "facultyShort": "外国語ベトナム語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ベトナム語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.8,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 364.62,
+    "avg": 404.19
+   },
+   {
+    "year": 2025,
+    "min": 383.5,
+    "avg": 418.2
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ベトナム語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-burmese",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ビルマ語専攻",
+  "facultyShort": "外国語ビルマ語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ビルマ語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 3.3,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 433.17,
+    "avg": 467.24
+   },
+   {
+    "year": 2025,
+    "min": 349.4,
+    "avg": 379.6
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ビルマ語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-hindi",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ヒンディー語専攻",
+  "facultyShort": "外国語ヒンディー語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ヒンディー語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 2.2,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 379.33,
+    "avg": 413.41
+   },
+   {
+    "year": 2025,
+    "min": 360.8,
+    "avg": 425.4
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ヒンディー語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-urdu",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ウルドゥー語専攻",
+  "facultyShort": "外国語ウルドゥー語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ウルドゥー語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 2.9,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 430.15,
+    "avg": 462.42
+   },
+   {
+    "year": 2025,
+    "min": 352.8,
+    "avg": 392.1
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ウルドゥー語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-arabic",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 アラビア語専攻",
+  "facultyShort": "外国語アラビア語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "アラビア語専攻",
+  "quota": 21,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 3.0,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 406.4,
+    "avg": 454.83
+   },
+   {
+    "year": 2025,
+    "min": 362.3,
+    "avg": 415.6
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "アラビア語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-persian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ペルシア語専攻",
+  "facultyShort": "外国語ペルシア語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ペルシア語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 3.6,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 405.9,
+    "avg": 460.27
+   },
+   {
+    "year": 2025,
+    "min": 338.5,
+    "avg": 383.3
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ペルシア語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-turkish",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 トルコ語専攻",
+  "facultyShort": "外国語トルコ語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "トルコ語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 1.9,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 383.53,
+    "avg": 424.71
+   },
+   {
+    "year": 2025,
+    "min": 403.3,
+    "avg": 433.5
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "トルコ語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-swahili",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 スワヒリ語専攻",
+  "facultyShort": "外国語スワヒリ語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "スワヒリ語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 70,
+  "bairitsu": 3.0,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 397.08,
+    "avg": 445.56
+   },
+   {
+    "year": 2025,
+    "min": 361.2,
+    "avg": 386.5
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "スワヒリ語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-russian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ロシア語専攻",
+  "facultyShort": "外国語ロシア語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ロシア語専攻",
+  "quota": 21,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.0,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 395.7,
+    "avg": 432.51
+   },
+   {
+    "year": 2025,
+    "min": 389.4,
+    "avg": 422.2
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ロシア語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-hungarian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ハンガリー語専攻",
+  "facultyShort": "外国語ハンガリー語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ハンガリー語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.1,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 399.95,
+    "avg": 445.54
+   },
+   {
+    "year": 2025,
+    "min": 401.8,
+    "avg": 422.6
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ハンガリー語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-danish",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 デンマーク語専攻",
+  "facultyShort": "外国語デンマーク語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "デンマーク語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.2,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 429.41,
+    "avg": 466.06
+   },
+   {
+    "year": 2025,
+    "min": 418.3,
+    "avg": 445.9
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "デンマーク語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-swedish",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 スウェーデン語専攻",
+  "facultyShort": "外国語スウェーデン語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "スウェーデン語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.1,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 433.18,
+    "avg": 465.68
+   },
+   {
+    "year": 2025,
+    "min": 431.9,
+    "avg": 468.5
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "スウェーデン語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-german",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ドイツ語専攻",
+  "facultyShort": "外国語ドイツ語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ドイツ語専攻",
+  "quota": 27,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 75,
+  "bairitsu": 2.6,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 453.12,
+    "avg": 486.01
+   },
+   {
+    "year": 2025,
+    "min": 419.8,
+    "avg": 454.5
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ドイツ語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-english",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 英語専攻",
+  "facultyShort": "外国語英語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "英語専攻",
+  "quota": 54,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 76,
+  "bairitsu": 2.4,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 378.65,
+    "avg": 421.32
+   },
+   {
+    "year": 2025,
+    "min": 440.1,
+    "avg": 476.1
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "英語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-french",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 フランス語専攻",
+  "facultyShort": "外国語フランス語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "フランス語専攻",
+  "quota": 21,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 75,
+  "bairitsu": 2.3,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 437.26,
+    "avg": 483.06
+   },
+   {
+    "year": 2025,
+    "min": 428.7,
+    "avg": 456.3
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "フランス語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-italian",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 イタリア語専攻",
+  "facultyShort": "外国語イタリア語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "イタリア語専攻",
+  "quota": 16,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 75,
+  "bairitsu": 2.5,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 452.03,
+    "avg": 490.49
+   },
+   {
+    "year": 2025,
+    "min": 405.8,
+    "avg": 439.3
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "イタリア語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-spanish",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 スペイン語専攻",
+  "facultyShort": "外国語スペイン語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "スペイン語専攻",
+  "quota": 27,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 62.5,
+  "kyoteRate": 75,
+  "bairitsu": 2.6,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 445.82,
+    "avg": 481.22
+   },
+   {
+    "year": 2025,
+    "min": 415.7,
+    "avg": 455.0
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "スペイン語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-portuguese",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 ポルトガル語専攻",
+  "facultyShort": "外国語ポルトガル語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "ポルトガル語専攻",
+  "quota": 21,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 3.5,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 413.13,
+    "avg": 452.77
+   },
+   {
+    "year": 2025,
+    "min": 402.9,
+    "avg": 431.8
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "ポルトガル語圏の言語・文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-fl-japanese",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "外国語学部 外国語学科 日本語専攻",
+  "facultyShort": "外国語日本語",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "日本語専攻",
+  "quota": 26,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.4,
+  "totalMax": 735,
+  "kyoteMax": 235,
+  "nijiMax": 500,
+  "kyoteBreakdown": "国50 数50(IA・ⅡBC) 外50(R:L=3:1) 理基25(1科目) 地歴・公民50(2科目) 情報10",
+  "kyoteNote": "合計235点（共テ比率32%）",
+  "nijiBreakdown": "英300・国100・数or世界史100",
+  "nijiNote": "2次英語の比重大（300/500）・国語記述あり",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 403.23,
+    "avg": 434.4
+   },
+   {
+    "year": 2025,
+    "min": 379.5,
+    "avg": 440.4
+   }
+  ],
+  "suitedFor": [
+   "2次英語（300点）で勝負したい人",
+   "共テより2次で逆転を狙う人",
+   "日本語・日本文化を深く学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "2段階選抜あり（Kei-Net掲載の予告倍率約2.3倍、要項で確認）",
+   "共テ理科は基礎1科目（発展2科目で代替可）",
+   "2次の数学・地歴（世界史）は選択"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-law-ipp",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "法学部 国際公共政策学科",
+  "facultyShort": "法学部国際公共政策",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "国際公共政策学科",
+  "quota": 72,
+  "quotaNote": "Kei-Net掲載の2027年度募集人員",
+  "hensachi": 65.0,
+  "kyoteRate": 81,
+  "bairitsu": 2.1,
+  "totalMax": 1200,
+  "kyoteMax": 600,
+  "nijiMax": 600,
+  "kyoteBreakdown": "国120 数120 理基80 外120(R90 L30) 地歴・公民120(2科目) 情報40",
+  "kyoteNote": "合計600点（共テ:2次＝1:1）",
+  "nijiBreakdown": "英200・数200・国200",
+  "nijiNote": "2次で国語・数学とも必須",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 835.13,
+    "avg": 892.41
+   },
+   {
+    "year": 2025,
+    "min": 823.4,
+    "avg": 879.7
+   }
+  ],
+  "suitedFor": [
+   "文系でも数学を2次で使える人",
+   "共テと2次をバランスよく取れる人",
+   "国際関係・政策に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数（Kei-Net掲載152人）÷募集人員72（Kei-Net 2027年度掲載）で算出",
+   "共テ理科は基礎2科目（発展2科目で代替可）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-econ",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "経済学部 経済・経営学科",
+  "facultyShort": "経済学部",
+  "category": "文系",
+  "isMedical": false,
+  "quotaLabel": "経済・経営学科",
+  "quota": 198,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 65.0,
+  "kyoteRate": 82,
+  "bairitsu": 3.5,
+  "totalMax": 600,
+  "kyoteMax": 300,
+  "nijiMax": 300,
+  "kyoteBreakdown": "国65 数65 外65(L16.25) 情報15 地歴・公民・理から3科目 各30",
+  "kyoteNote": "C配点：合計300点（A/B/C配点の詳細は脚注）",
+  "nijiBreakdown": "国100・数100・英100（C配点）",
+  "nijiNote": "2次で国語・数学とも必須・A/B/C 3種の配点で判定",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": true,
+  "results": [
+   {
+    "year": 2026,
+    "min": 432.7,
+    "avg": 446.63
+   }
+  ],
+  "suitedFor": [
+   "共テ型・2次型どちらでも勝負できる人",
+   "文系でも数学を2次で使える人",
+   "英・数・国の3教科型が得意な人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点はC配点（共テ300＋2次300）での総合点（2026年度大学公表の結果一覧表）",
+   "選抜方法：A配点（共テ540＋2次60）とB配点（共テ60＋2次540）それぞれ上位65位以内を先に合格とし、残りをC配点で判定",
+   "2026年度 A配点：最低505.96／平均517.14、B配点：最低434.13／平均452.81（各600点満点）",
+   "2025年度はベネッセに600点満点で最低512.3／平均521.9の掲載があるが配点区分不明のため不採用",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "ボーダー（Kei-Net）はC配点の行として掲載"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://search.keinet.ne.jp/1295/general/exam_subject",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=025",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://search.keinet.ne.jp/1295/general/exam_result",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-sci-math",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "理学部 数学科",
+  "facultyShort": "理学部数学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "数学科",
+  "quota": 42,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 81,
+  "bairitsu": 3.2,
+  "totalMax": 1010,
+  "kyoteMax": 310,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数50 理50(2科目) 外50(L12.5) 情報10 地歴・公民50",
+  "kyoteNote": "合計310点（国語の比重が相対的に高い）",
+  "nijiBreakdown": "数250・理250(物/化/生から2科目)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 628.87,
+    "avg": 683.82
+   },
+   {
+    "year": 2025,
+    "min": 588.9,
+    "avg": 648.0
+   }
+  ],
+  "suitedFor": [
+   "2次比率約7割で逆転を狙う人",
+   "共テより2次で差をつけたい人",
+   "数学の2次記述に自信がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "合格者は第1～3次判定のいずれかで決定（詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=030",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-sci-chem",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "理学部 化学科",
+  "facultyShort": "理学部化学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "化学科",
+  "quota": 69,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.4,
+  "totalMax": 1010,
+  "kyoteMax": 310,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数50 理50(2科目) 外50(L12.5) 情報10 地歴・公民50",
+  "kyoteNote": "合計310点（国語の比重が相対的に高い）",
+  "nijiBreakdown": "数250・理250(物/化/生から2科目)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 618.77,
+    "avg": 662.64
+   },
+   {
+    "year": 2025,
+    "min": 573.2,
+    "avg": 614.9
+   }
+  ],
+  "suitedFor": [
+   "2次比率約7割で逆転を狙う人",
+   "共テより2次で差をつけたい人",
+   "化学を軸に理科2科目で稼げる人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "合格者は第1～3次判定のいずれかで決定（詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=030",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-sci-bio",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "理学部 生物科学科 生物科学コース",
+  "facultyShort": "理学部生物科学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "生物科学科 生物科学コース",
+  "quota": 26,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 82,
+  "bairitsu": 3.8,
+  "totalMax": 1010,
+  "kyoteMax": 310,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数50 理50(2科目) 外50(L12.5) 情報10 地歴・公民50",
+  "kyoteNote": "合計310点（国語の比重が相対的に高い）",
+  "nijiBreakdown": "数250・理250(物/化/生から2科目)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 637.92,
+    "avg": 674.61
+   },
+   {
+    "year": 2025,
+    "min": 599.3,
+    "avg": 639.4
+   }
+  ],
+  "suitedFor": [
+   "2次比率約7割で逆転を狙う人",
+   "共テより2次で差をつけたい人",
+   "生物を2次理科で使いたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "合格者は第1～3次判定のいずれかで決定（詳細は要項）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=030",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-sci-biosci",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "理学部 生物科学科 生命理学コース",
+  "facultyShort": "理学部生命理学",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "生物科学科 生命理学コース",
+  "quota": 22,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "bairitsu": 2.4,
+  "totalMax": 1010,
+  "kyoteMax": 310,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国100 数50 理50(2科目) 外50(L12.5) 情報10 地歴・公民50",
+  "kyoteNote": "合計310点（国語の比重が相対的に高い）",
+  "nijiBreakdown": "数250・理250(物理・化学)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 601.87,
+    "avg": 625.67
+   },
+   {
+    "year": 2025,
+    "min": 561.4,
+    "avg": 593.7
+   }
+  ],
+  "suitedFor": [
+   "2次比率約7割で逆転を狙う人",
+   "共テより2次で差をつけたい人",
+   "物理・化学で生命科学を学びたい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "合格者は第1～3次判定のいずれかで決定（詳細は要項）",
+   "2次理科はパスナビ掲載で物理・化学の2科目（選択可否は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=030",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-med-nurs",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "医学部 保健学科 看護学専攻",
+  "facultyShort": "保健看護学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "看護学専攻",
+  "quota": 70,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 71,
+  "bairitsu": 1.8,
+  "totalMax": 1025,
+  "kyoteMax": 625,
+  "nijiMax": 400,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外200(L50) 情報25 地歴・公民100(1科目)",
+  "kyoteNote": "合計625点",
+  "nijiBreakdown": "数100(数Ⅲ除く)・理100(1科目)・英200",
+  "nijiNote": "2次国語なし・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 638.75,
+    "avg": 694.73
+   },
+   {
+    "year": 2025,
+    "min": 627.2,
+    "avg": 677.5
+   }
+  ],
+  "suitedFor": [
+   "共テ比率約6割で安定して取れる人",
+   "英語が得意な人（共テ・2次とも重い）",
+   "看護職を目指す人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "共テ理科は発展2科目（基礎科目は選択不可）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=035",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-med-rad",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "医学部 保健学科 放射線技術科学専攻",
+  "facultyShort": "保健放射線技術科学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "放射線技術科学専攻",
+  "quota": 34,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 55.0,
+  "kyoteRate": 72,
+  "bairitsu": 2.1,
+  "totalMax": 1195,
+  "kyoteMax": 520,
+  "nijiMax": 675,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外100(L25) 情報20 地歴・公民100(1科目)",
+  "kyoteNote": "合計520点",
+  "nijiBreakdown": "数225・理225(2科目)・英225",
+  "nijiNote": "2次国語なし・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 614.12,
+    "avg": 687.77
+   },
+   {
+    "year": 2025,
+    "min": 633.7,
+    "avg": 705.3
+   }
+  ],
+  "suitedFor": [
+   "数・理・英を均等に取れる人",
+   "2次比率5割強で逆転を狙う人",
+   "医療×物理工学に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "共テ理科は発展2科目（基礎科目は選択不可）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=035",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-med-lab",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "医学部 保健学科 検査技術科学専攻",
+  "facultyShort": "保健検査技術科学",
+  "category": "看護・保健",
+  "isMedical": false,
+  "quotaLabel": "検査技術科学専攻",
+  "quota": 36,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 57.5,
+  "kyoteRate": 74,
+  "bairitsu": 2.4,
+  "totalMax": 1195,
+  "kyoteMax": 520,
+  "nijiMax": 675,
+  "kyoteBreakdown": "国100 数100 理100(2科目) 外100(L25) 情報20 地歴・公民100(1科目)",
+  "kyoteNote": "合計520点",
+  "nijiBreakdown": "数225・理225(2科目)・英225",
+  "nijiNote": "2次国語なし・面接なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 676.57,
+    "avg": 738.68
+   },
+   {
+    "year": 2025,
+    "min": 616.5,
+    "avg": 680.7
+   }
+  ],
+  "suitedFor": [
+   "数・理・英を均等に取れる人",
+   "2次比率5割強で逆転を狙う人",
+   "臨床検査・生命科学に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "共テ理科は発展2科目（基礎科目は選択不可）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=035",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-eng-ans",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "工学部 応用自然科学科",
+  "facultyShort": "工学部応用自然",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "応用自然科学科",
+  "quota": 200,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.2,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 613.49,
+    "avg": 664.12
+   },
+   {
+    "year": 2025,
+    "min": 590.9,
+    "avg": 644.5
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "化学・生物・物理の工学に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-eng-ap",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "工学部 応用理工学科",
+  "facultyShort": "工学部応用理工",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "応用理工学科",
+  "quota": 223,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.3,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 611.36,
+    "avg": 658.57
+   },
+   {
+    "year": 2025,
+    "min": 587.0,
+    "avg": 641.0
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "機械・材料系に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-eng-ee",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "工学部 環境・エネルギー工学科",
+  "facultyShort": "工学部環境エネ",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "環境・エネルギー工学科",
+  "quota": 67,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "bairitsu": 2.6,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 619.87,
+    "avg": 663.95
+   },
+   {
+    "year": 2025,
+    "min": 590.9,
+    "avg": 643.7
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "環境・エネルギー問題に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-eng-ce",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "工学部 地球総合工学科",
+  "facultyShort": "工学部地球総合",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "地球総合工学科",
+  "quota": 106,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.4,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 605.49,
+    "avg": 667.48
+   },
+   {
+    "year": 2025,
+    "min": 597.2,
+    "avg": 652.5
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "建築・土木・船舶に関心がある人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=050",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-es-ep",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "基礎工学部 電子物理科学科",
+  "facultyShort": "基礎工電子物理",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "電子物理科学科",
+  "quota": 90,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 79,
+  "bairitsu": 2.1,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 611.94,
+    "avg": 658.46
+   },
+   {
+    "year": 2025,
+    "min": 593.0,
+    "avg": 635.5
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "物理・エレクトロニクスが好きな人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=055",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-es-chem",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "基礎工学部 化学応用科学科",
+  "facultyShort": "基礎工化学応用",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "化学応用科学科",
+  "quota": 71,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 77,
+  "bairitsu": 1.8,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 599.55,
+    "avg": 654.51
+   },
+   {
+    "year": 2025,
+    "min": 590.6,
+    "avg": 640.1
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "化学を工学的に応用したい人"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=055",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ },
+ {
+  "id": "osaka-es-sys",
+  "univ": "大阪大学",
+  "univShort": "阪大",
+  "faculty": "基礎工学部 システム科学科",
+  "facultyShort": "基礎工システム",
+  "category": "理系",
+  "isMedical": false,
+  "quotaLabel": "システム科学科",
+  "quota": 148,
+  "quotaNote": "2026年度募集人員（2027年度は要項で確認）",
+  "hensachi": 60.0,
+  "kyoteRate": 78,
+  "bairitsu": 2.1,
+  "totalMax": 1025,
+  "kyoteMax": 325,
+  "nijiMax": 700,
+  "kyoteBreakdown": "国75 数75 理50(2科目) 外50(L12.5) 情報25 地歴・公民50",
+  "kyoteNote": "合計325点",
+  "nijiBreakdown": "数250・理250(物理必須＋化/生)・英200",
+  "nijiNote": "2次国語なし",
+  "hasInterview": false,
+  "hasEssay": false,
+  "hasJapaneseEssay": false,
+  "results": [
+   {
+    "year": 2026,
+    "min": 620.97,
+    "avg": 676.56
+   },
+   {
+    "year": 2025,
+    "min": 616.6,
+    "avg": 659.1
+   }
+  ],
+  "suitedFor": [
+   "数学・物理の記述力に自信がある人",
+   "2次比率約7割で逆転を狙う人",
+   "機械・電子・生体システムに関心"
+  ],
+  "footnotes": [
+   "合格最低点・平均点は共テ＋個別の総合点（2026年度は大学公表の結果一覧表）",
+   "2025年度の値はベネッセ掲載の大学公表値（小数1桁）",
+   "倍率は2026年度 志願者数÷募集人員（パスナビ／Kei-Net掲載の人数から算出）",
+   "配点はパスナビ掲載の学部共通配点（学科別の差異は要項で確認）"
+  ],
+  "flags": {
+   "difficulty": "yobiko",
+   "allocation": "official",
+   "results": "official",
+   "bairitsu": "secondary"
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/1295/general/border_rate",
+   "https://passnavi.obunsha.co.jp/univ/0590/subject/?facultyID=055",
+   "https://passnavi.obunsha.co.jp/univ/0590/bairitsu/",
+   "https://www.osaka-u.ac.jp/ja/admissions/faculty/general/files/20260401_result.pdf/@@download/file",
+   "https://manabi.benesse.ne.jp/daigaku/school/1315/nyushi/heikin/"
+  ],
+  "difficultyYear": "2027年度ボーダー（河合塾）",
+  "bairitsuYear": "2026",
+  "bairitsuType": "志願"
+ }
+]
